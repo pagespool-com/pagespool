@@ -12,13 +12,13 @@ Pagespool hosts seven open-source document engines under their own names: Doclin
 ## Connect
 
 - MCP endpoints (streamable HTTP), one per server:
-  - Docling by Pagespool: https://api.pagespool.com/mcp/docling/
-  - MarkItDown by Pagespool: https://api.pagespool.com/mcp/markitdown/
-  - WeasyPrint by Pagespool: https://api.pagespool.com/mcp/weasyprint/
-  - veraPDF by Pagespool: https://api.pagespool.com/mcp/verapdf/
-  - Gotenberg by Pagespool: https://api.pagespool.com/mcp/gotenberg/
-  - OCRmyPDF by Pagespool: https://api.pagespool.com/mcp/ocrmypdf/
-  - EPUBCheck by Pagespool: https://api.pagespool.com/mcp/epubcheck/
+  - Pagespool for Docling: https://api.pagespool.com/mcp/docling/
+  - Pagespool for MarkItDown: https://api.pagespool.com/mcp/markitdown/
+  - Pagespool for WeasyPrint: https://api.pagespool.com/mcp/weasyprint/
+  - Pagespool for veraPDF: https://api.pagespool.com/mcp/verapdf/
+  - Pagespool for Gotenberg: https://api.pagespool.com/mcp/gotenberg/
+  - Pagespool for OCRmyPDF: https://api.pagespool.com/mcp/ocrmypdf/
+  - Pagespool for EPUBCheck: https://api.pagespool.com/mcp/epubcheck/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
 - API reference: https://api.pagespool.com/docs
 
