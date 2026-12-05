@@ -1,8 +1,8 @@
 # Pagespool
 
-**Seven open-source document engines behind one API key: Docling, MarkItDown, WeasyPrint, veraPDF, Gotenberg, OCRmyPDF, EPUBCheck.**
+**Hosted MarkItDown: Word, PowerPoint, Excel, HTML and PDF text to Markdown, by API or MCP. Also WeasyPrint, Gotenberg, veraPDF and EPUBCheck as free tools.**
 
-Pagespool hosts seven open-source document engines under their own names: Docling, MarkItDown, WeasyPrint, veraPDF, Gotenberg, OCRmyPDF and EPUBCheck. Each engine has its own REST API, MCP server and web tool, and one API key works for all seven. Docling, veraPDF and Gotenberg answer on their own routes, so their clients work with a new base URL. The servers are in Germany.
+Pagespool hosts MarkItDown, the open-source converter from documents to Markdown. It takes Word, PowerPoint, Excel and HTML files and the text of PDFs, through a REST API, an MCP server and web tools. Four more open-source engines are hosted beside it as free tools: WeasyPrint for HTML to PDF, Gotenberg for Office files and HTML to PDF, veraPDF for PDF/A and PDF/UA checks, and EPUBCheck for EPUB checks. Each engine has its own REST API and MCP server, and one API key works for all five.
 
 ## Use it from
 
@@ -13,18 +13,16 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 
 | Server | Endpoint |
 |---|---|
-| Pagespool for Docling | `https://api.pagespool.com/mcp/docling/` |
 | Pagespool for MarkItDown | `https://api.pagespool.com/mcp/markitdown/` |
 | Pagespool for WeasyPrint | `https://api.pagespool.com/mcp/weasyprint/` |
 | Pagespool for veraPDF | `https://api.pagespool.com/mcp/verapdf/` |
 | Pagespool for Gotenberg | `https://api.pagespool.com/mcp/gotenberg/` |
-| Pagespool for OCRmyPDF | `https://api.pagespool.com/mcp/ocrmypdf/` |
 | Pagespool for EPUBCheck | `https://api.pagespool.com/mcp/epubcheck/` |
 
 Claude Code, one server:
 
 ```sh
-claude mcp add --transport http pagespool-docling https://api.pagespool.com/mcp/docling/
+claude mcp add --transport http pagespool-markitdown https://api.pagespool.com/mcp/markitdown/
 ```
 
 Claude Code, every server: `/plugin marketplace add pagespool-com/pagespool` then `/plugin install pagespool@pagespool` (set `PAGESPOOL_API_KEY` for your key).
@@ -34,8 +32,8 @@ Cursor / Windsurf / Cline / Claude Desktop:
 ```json
 {
   "mcpServers": {
-    "pagespool-docling": {
-      "url": "https://api.pagespool.com/mcp/docling/"
+    "pagespool-markitdown": {
+      "url": "https://api.pagespool.com/mcp/markitdown/"
     }
   }
 }
@@ -50,7 +48,7 @@ One-click installs for every client: https://pagespool.com/connect
 - **Website:** https://pagespool.com/go/github
 - **API docs:** https://api.pagespool.com/docs · [OpenAPI](https://api.pagespool.com/openapi.json)
 - **Pricing:** https://pagespool.com/pricing
-- **Convert HTML to PDF free:** https://pagespool.com/tools/html-to-pdf
+- **Convert Word to Markdown free:** https://pagespool.com/tools/word-to-markdown
 - **llms.txt:** https://pagespool.com/llms.txt
 - **Privacy policy:** https://pagespool.com/privacy
 - **Support:** https://pagespool.com/support
