@@ -1,6 +1,6 @@
 ---
 name: "pagespool"
-description: "Hosted MarkItDown: Word, PowerPoint, Excel, HTML and PDF text to Markdown, by API or MCP. Also WeasyPrint, Gotenberg, veraPDF, EPUBCheck, Docling and OCRmyPDF as free tools. Use it through the Pagespool MCP servers under https://api.pagespool.com/mcp/."
+description: "Hosted MarkItDown: Word, PowerPoint, Excel, HTML and PDF text to Markdown, by API or MCP. Free: WeasyPrint, Gotenberg, veraPDF, EPUBCheck, Docling, OCRmyPDF. Use it through the Pagespool MCP servers under https://api.pagespool.com/mcp/."
 license: "MIT"
 compatibility: "Needs network access to https://api.pagespool.com; a tool that needs an account asks for an API key or a sign-in."
 ---
