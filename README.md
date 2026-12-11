@@ -20,6 +20,7 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 | Pagespool for EPUBCheck | `https://api.pagespool.com/mcp/epubcheck/` |
 | Pagespool for Docling | `https://api.pagespool.com/mcp/docling/` |
 | Pagespool for OCRmyPDF | `https://api.pagespool.com/mcp/ocrmypdf/` |
+| Pagespool for Citations | `https://api.pagespool.com/mcp/citations/` |
 
 Claude Code, one server:
 
