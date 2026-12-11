@@ -19,6 +19,7 @@ Pagespool hosts MarkItDown, the open-source converter from documents to Markdown
   - Pagespool for EPUBCheck: https://api.pagespool.com/mcp/epubcheck/
   - Pagespool for Docling: https://api.pagespool.com/mcp/docling/
   - Pagespool for OCRmyPDF: https://api.pagespool.com/mcp/ocrmypdf/
+  - Pagespool for Citations: https://api.pagespool.com/mcp/citations/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
 - API reference: https://api.pagespool.com/docs
 
