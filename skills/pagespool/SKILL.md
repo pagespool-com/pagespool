@@ -1,13 +1,13 @@
 ---
 name: "pagespool"
-description: "Connectors for Claude and MCP servers: transcription, citations, video, image and ebook conversion, screenshots, documents to Markdown. Use it through the Pagespool MCP servers under https://api.pagespool.com/mcp/."
+description: "Connectors for Claude and MCP servers: transcription, citations, audio, video, image and ebook conversion, screenshots, documents to Markdown and PDF. Use it through the Pagespool MCP servers under https://api.pagespool.com/mcp/."
 license: "MIT"
 compatibility: "Needs network access to https://api.pagespool.com; a tool that needs an account asks for an API key or a sign-in."
 ---
 
 # Pagespool
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents. Seven connectors transcribe audio and video, format citations, convert videos, images and ebooks and take website screenshots; each has two free runs a day. MarkItDown converts Word, PowerPoint, Excel and HTML files and the text of PDFs to Markdown through a REST API, an MCP server and web tools, with two free conversions a day and more as a pack or a plan. Six more document engines are free beside it: WeasyPrint, Gotenberg, veraPDF, EPUBCheck, Docling and OCRmyPDF.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, fifteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks and take website screenshots. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
 
 ## Connect
 
@@ -26,7 +26,7 @@ Pagespool runs open-source engines as connectors for Claude and as MCP servers f
   - Pagespool for Video Transcription: https://api.pagespool.com/mcp/videotranscription/
   - Pagespool for Video Conversion: https://api.pagespool.com/mcp/videoconversion/
   - Pagespool for Calibre: https://api.pagespool.com/mcp/calibre/
+  - Pagespool for Audio Conversion: https://api.pagespool.com/mcp/audioconversion/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
-- API reference: https://api.pagespool.com/docs
 
 Maintained by the Pagespool team.
