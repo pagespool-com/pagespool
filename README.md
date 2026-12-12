@@ -1,8 +1,8 @@
 # Pagespool
 
-**Connectors for Claude and MCP servers: transcription, citations, video, image and ebook conversion, screenshots, documents to Markdown.**
+**Connectors for Claude and MCP servers: transcription, citations, audio, video, image and ebook conversion, screenshots, documents to Markdown and PDF.**
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents. Seven connectors transcribe audio and video, format citations, convert videos, images and ebooks and take website screenshots; each has two free runs a day. MarkItDown converts Word, PowerPoint, Excel and HTML files and the text of PDFs to Markdown through a REST API, an MCP server and web tools, with two free conversions a day and more as a pack or a plan. Six more document engines are free beside it: WeasyPrint, Gotenberg, veraPDF, EPUBCheck, Docling and OCRmyPDF.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, fifteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks and take website screenshots. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
 
 ## Use it from
 
@@ -27,6 +27,7 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 | Pagespool for Video Transcription | `https://api.pagespool.com/mcp/videotranscription/` |
 | Pagespool for Video Conversion | `https://api.pagespool.com/mcp/videoconversion/` |
 | Pagespool for Calibre | `https://api.pagespool.com/mcp/calibre/` |
+| Pagespool for Audio Conversion | `https://api.pagespool.com/mcp/audioconversion/` |
 
 Claude Code, one server:
 
@@ -50,22 +51,13 @@ Cursor / Windsurf / Cline / Claude Desktop:
 
 One-click installs for every client: https://pagespool.com/connect
 
-**Integrations** (Dify, Python SDK and templates): https://github.com/pagespool-com/pagespool-integrations
-
 ## Links
 
 - **Website:** https://pagespool.com/go/github
-- **API docs:** https://api.pagespool.com/docs · [OpenAPI](https://api.pagespool.com/openapi.json)
 - **Pricing:** https://pagespool.com/pricing
-- **Convert Word to Markdown free:** https://pagespool.com/tools/word-to-markdown
 - **llms.txt:** https://pagespool.com/llms.txt
 - **Privacy policy:** https://pagespool.com/privacy
 - **Support:** https://pagespool.com/support
-
-## API
-
-Base URL `https://api.pagespool.com/` — authenticate with an `X-API-Key` header;
-anonymous calls work at a lower rate limit.
 
 ## About the files here
 
