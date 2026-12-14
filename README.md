@@ -2,7 +2,7 @@
 
 **Connectors for Claude and MCP servers: transcription, citations, audio, video, image and ebook conversion, screenshots, documents to Markdown and PDF.**
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, fifteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks and take website screenshots. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, sixteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots and check KiCad circuit boards. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
 
 ## Use it from
 
@@ -25,9 +25,10 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 | Pagespool for Image Conversion | `https://api.pagespool.com/mcp/imageconversion/` |
 | Pagespool for Audio Transcription | `https://api.pagespool.com/mcp/audiotranscription/` |
 | Pagespool for Video Transcription | `https://api.pagespool.com/mcp/videotranscription/` |
-| Pagespool for Video Conversion | `https://api.pagespool.com/mcp/videoconversion/` |
 | Pagespool for Calibre | `https://api.pagespool.com/mcp/calibre/` |
-| Pagespool for Audio Conversion | `https://api.pagespool.com/mcp/audioconversion/` |
+| Pagespool for FFmpeg | `https://api.pagespool.com/mcp/ffmpeg/` |
+| Pagespool for LibreOffice | `https://api.pagespool.com/mcp/libreoffice/` |
+| Pagespool for KiCad | `https://api.pagespool.com/mcp/kicad/` |
 
 Claude Code, one server:
 
