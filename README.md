@@ -2,7 +2,7 @@
 
 **Connectors for Claude and MCP servers: transcription, citations, audio, video, image and ebook conversion, screenshots, documents to Markdown and PDF.**
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, nineteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape and open websites in a Playwright browser that Claude clicks and types in. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, twenty in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF and open websites in a Playwright browser that Claude clicks and types in. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
 
 ## Use it from
 
@@ -32,6 +32,7 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 | Pagespool for OpenSCAD | `https://api.pagespool.com/mcp/openscad/` |
 | Pagespool for Inkscape | `https://api.pagespool.com/mcp/inkscape/` |
 | Pagespool for Playwright | `https://api.pagespool.com/mcp/playwright/` |
+| Pagespool for LaTeX | `https://api.pagespool.com/mcp/latex/` |
 
 Claude Code, one server:
 
@@ -53,7 +54,7 @@ Cursor / Windsurf / Cline / Claude Desktop:
 }
 ```
 
-One-click installs for every client: https://pagespool.com/connect
+Install steps for every client, on each connector's page: https://pagespool.com/connectors
 
 ## Links
 
