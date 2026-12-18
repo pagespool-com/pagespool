@@ -7,7 +7,7 @@ compatibility: "Needs network access to https://api.pagespool.com; a tool that n
 
 # Pagespool
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, nineteen in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape and open websites in a Playwright browser that Claude clicks and types in. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, twenty in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF and open websites in a Playwright browser that Claude clicks and types in. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
 
 ## Connect
 
@@ -31,6 +31,7 @@ Pagespool runs open-source engines as connectors for Claude and as MCP servers f
   - Pagespool for OpenSCAD: https://api.pagespool.com/mcp/openscad/
   - Pagespool for Inkscape: https://api.pagespool.com/mcp/inkscape/
   - Pagespool for Playwright: https://api.pagespool.com/mcp/playwright/
+  - Pagespool for LaTeX: https://api.pagespool.com/mcp/latex/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
 
 Maintained by the Pagespool team.
