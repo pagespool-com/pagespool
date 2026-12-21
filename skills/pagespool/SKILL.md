@@ -7,7 +7,7 @@ compatibility: "Needs network access to https://api.pagespool.com; a tool that n
 
 # Pagespool
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, twenty in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF and test public web pages in a Playwright browser. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has two free runs a day; after them a call costs credits, from a monthly plan or a one-time pack.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 20 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF and test public web pages in a Playwright browser. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
 
 ## Connect
 
