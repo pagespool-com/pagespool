@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-website-tester",
+  "displayName": "Website Tester",
+  "version": "1.0.0",
+  "description": "Find out what is broken on your public website. Claude clicks through the menu, the main buttons and a form like a visitor, on a computer and a phone, and tells you each fault with the steps to repeat it, and what works. A test takes 15 minutes at most and never signs in or pays.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/playwright",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "website testing",
+    "test my website",
+    "contact form test",
+    "mobile test",
+    "playwright"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/playwright",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
