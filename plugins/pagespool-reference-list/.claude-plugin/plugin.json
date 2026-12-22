@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-reference-list",
+  "displayName": "Reference List",
+  "version": "1.0.0",
+  "description": "Turn DOIs, ISBNs, PubMed IDs, arXiv IDs and article links into a reference list with in-text citations, in APA, MLA, Chicago, IEEE and other styles, or as BibTeX or RIS. Claude names every source without a record.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/citations",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "citations",
+    "reference list",
+    "bibliography",
+    "apa",
+    "bibtex"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/citations",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
