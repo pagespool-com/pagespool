@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-3d-print-designer",
+  "displayName": "3D Print Designer",
+  "version": "1.0.0",
+  "description": "Describe a part you need, such as a bracket, a box or a spacer, and get an STL or 3MF file for your 3D printer. Claude writes the design as OpenSCAD code, checks a picture and the measurements, and gives you the code to change later.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "3d printing",
+    "stl",
+    "3mf",
+    "openscad",
+    "3d model"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
