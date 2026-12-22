@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Citations": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/citations"
+    }
+  }
+}
