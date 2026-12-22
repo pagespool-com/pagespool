@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-website-review",
+  "displayName": "Website Review",
+  "version": "1.0.0",
+  "description": "Get feedback on a web page. Claude takes a desktop and a phone screenshot of a public link, looks at both, and tells you what a first-time visitor understands, up to five fixes in order of importance, and what is off on the phone.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/website-screenshots",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "website review",
+    "landing page feedback",
+    "website feedback",
+    "mobile view",
+    "screenshot"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/website-screenshots",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
