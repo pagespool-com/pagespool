@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Broken Links": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/brokenlinks"
+    }
+  }
+}
