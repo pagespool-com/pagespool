@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-pdf-to-markdown",
+  "displayName": "PDF to Markdown",
+  "version": "1.0.0",
+  "description": "Convert PDFs, Word files and web pages to Markdown, from a link or an attached file. A long PDF comes back as one file with its outline, and up to 10 linked PDFs convert in one go.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/markitdown",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "pdf to markdown",
+    "convert pdf",
+    "markdown",
+    "word to markdown",
+    "ocr"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/markitdown",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
