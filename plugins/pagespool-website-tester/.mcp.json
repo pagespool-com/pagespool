@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Playwright": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/playwright"
+    }
+  }
+}
