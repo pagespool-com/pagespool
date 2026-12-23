@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Inkscape": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/inkscape"
+    }
+  }
+}
