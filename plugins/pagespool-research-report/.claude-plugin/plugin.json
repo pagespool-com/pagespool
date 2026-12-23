@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-research-report",
+  "displayName": "Research Report Writer",
+  "version": "1.0.0",
+  "description": "Ask a question and get a short report with the source beside each figure. Claude takes your links or finds sources, reads the text of the most important PDFs and web pages, shows where they disagree and lists what it could not read.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/markitdown",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "research report",
+    "literature review",
+    "research papers",
+    "sources",
+    "pdf"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/markitdown",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
