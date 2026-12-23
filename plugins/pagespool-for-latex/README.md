@@ -1,12 +1,12 @@
-# Pagespool for LaTeX
+# LaTeX to PDF
 
-Tell Claude what document you need and get it as a PDF set in LaTeX: a résumé, a cover letter, a paper, a report or Beamer slides. Claude writes the source, has it compiled, and looks at the first page and the warnings before it gives you the download link. It also compiles a .tex file or a zipped project you already have, and helps with the errors LaTeX reports. You don't need a LaTeX installation.
+Tell Claude what document you need and get it as a PDF set in LaTeX: a resume, a cover letter, a paper, a report or Beamer slides. Claude writes the source, has it compiled, and looks at the first page and the warnings before it gives you the download link. It also compiles a .tex file or a zipped project you already have, and helps with the errors LaTeX reports. You don't need a LaTeX installation.
 
 ## What you can ask
 
-- "Write a one-page résumé for an invented operations analyst and give me the PDF."
+- "Write a one-page resume for an invented operations analyst and give me the PDF."
 - "Compile this LaTeX project to a PDF and show me the first page: https://pagespool.com/app-static/samples/paper-project.zip"
-- "Turn this LaTeX résumé into a PDF: https://pagespool.com/app-static/samples/resume.tex"
+- "Turn this LaTeX resume into a PDF: https://pagespool.com/app-static/samples/resume.tex"
 
 The links are public samples. For a document of your own, use its public link, or paste the LaTeX code into the chat.
 
