@@ -14,7 +14,7 @@ If the person only wants a question answered about a PDF they attached, read it 
 For a public https link:
 
 - One PDF of up to about 10 pages: `convert_pdf_link_to_markdown`, up to 8 MB. The text comes back to you, so you can set the headings and hand over a finished note.
-- One longer PDF, or when the plain file is wanted: `convert_long_pdf_link_to_markdown_file`, up to 200 pages and 20 MB. The person gets a file with the whole text, and you get its outline. The file has no headings: say so, and give the outline as the list of headings to set.
+- One longer PDF, or when the plain file is wanted: `convert_long_pdf_link_to_markdown_file`, 200 pages a call, up to 20 MB. The person gets a file with the text, and you get the outline. A PDF of more than 200 pages gives its first 200, and `page_range`, such as [201, 400], gives others. Each call is one run. The file has no headings: say so, and give the outline as the list of headings to set.
 - 2 to 10 PDFs: `convert_many_pdf_links_to_markdown` in one call, up to 200 pages in total and 8 MB each. It returns a ZIP, or one file with `combine` set to true.
 - A Word file: `convert_docx_link_to_markdown`.
 - A web page: `convert_web_page_link_to_markdown`. Content that the page loads with JavaScript is missing from the result.
@@ -35,7 +35,7 @@ A free account has two runs a day on this connector, and one call is one run. Pu
 - The text layer of a PDF comes back without headings. Set them from the document's own section titles when the person asked for clean Markdown or notes, otherwise offer it. Never change the wording.
 - Convert the document the person gave. If the same text exists as a web page that would convert better, say so and let them choose, because a second conversion is the second run of the day.
 - Page headers, footers and page numbers can stand in the middle of the text. Offer to take them out, and do it only when the person agrees.
-- If the last line says that the output was cut, the rest is missing. Use `convert_long_pdf_link_to_markdown_file` for the whole text. It takes a link, so ask for one if the PDF was attached.
+- If the last line says that the output was cut, the rest is missing. Use `convert_long_pdf_link_to_markdown_file` for the whole text, 200 pages a call. It takes a link, so ask for one if the PDF was attached.
 - A download link works for one hour. Tell the person to save the file now.
 - For several PDFs, name each one that was not converted, with the reason.
 
@@ -47,6 +47,6 @@ A failed call uses no run.
 
 - The site refuses the download: ask the person to download the PDF and attach it.
 - No text comes back: the PDF is probably a scan. Ask for it as an attachment and use the OCR tool.
-- The PDF has more than 200 pages: say so. A shorter part of it can be converted if the person splits the file.
+- A PDF was left out of a batch because the call's 200 pages were used up: convert it by itself with `convert_long_pdf_link_to_markdown_file`. That is another run.
 - Today's runs are used up: pass that on in one sentence and don't call again.
 - The tools are missing: the person has to connect the connector on this plugin's page first.
