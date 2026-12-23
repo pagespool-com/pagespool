@@ -21,7 +21,7 @@ You need a free Pagespool account. Claude asks you to sign in the first time. Th
 | What you convert | Limit |
 |---|---|
 | A file or a linked PDF, as text in the chat | 8 MB |
-| A long linked PDF, as a file | 200 pages and 20 MB |
+| A long linked PDF, as a file | 200 pages a run, up to 20 MB |
 | 2 to 10 linked PDFs | 200 pages in total, 8 MB each |
 | An attached PDF with OCR, or with its tables and headings kept | 3 pages a run |
 
