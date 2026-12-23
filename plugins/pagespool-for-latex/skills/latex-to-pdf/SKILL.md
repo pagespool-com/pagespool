@@ -1,6 +1,6 @@
 ---
 name: latex-to-pdf
-description: Use before writing or compiling LaTeX, for example when someone wants a résumé, CV, cover letter, paper, thesis, report or Beamer slides as a PDF, has a .tex file or an Overleaf project to compile, or is stuck on a LaTeX error. Knows which compile tool to choose, which fonts the server has, what a misleading LaTeX error points to and which mistakes cost one of the two free runs a day. Not for Word documents, and not for editing or merging PDFs that already exist.
+description: Use before writing or compiling LaTeX, for example when someone wants a resume, CV, cover letter, paper, thesis, report or Beamer slides as a PDF, has a .tex file or an Overleaf project to compile, or is stuck on a LaTeX error. Knows which compile tool to choose, which fonts the server has, what a misleading LaTeX error points to and which mistakes cost one of the two free runs a day. Not for Word documents, and not for editing or merging PDFs that already exist.
 ---
 
 # LaTeX to PDF
@@ -9,7 +9,7 @@ Turn a request or an existing LaTeX source into a PDF, and give the person the s
 
 ## Get the facts
 
-Never invent facts for a résumé, a letter or a paper: employers, dates, degrees, numbers, results, sources, unless the person asks for an invented example. Ask once, in one message, for what is missing, or mark each gap visibly in the document, such as "[start date]".
+Never invent facts for a resume, a letter or a paper: employers, dates, degrees, numbers, results, sources, unless the person asks for an invented example. Ask once, in one message, for what is missing, or mark each gap visibly in the document, such as "[start date]".
 
 ## Choose the tool
 
@@ -48,7 +48,7 @@ A free account has two runs a day on this connector, and each PDF is one run:
 
 ## Check before you hand it over
 
-- `pages` fits the request. A résumé asked for on one page has one page.
+- `pages` fits the request. A resume asked for on one page has one page.
 - The picture shows page 1 only: nothing cut off, no overlap, no stray symbols. If there are more pages, ask the person to look through them.
 - `warnings` is empty. It lists undefined citations and references, missing characters, BibTeX and Biber warnings, and boxes more than 5 pt too wide or high.
 
