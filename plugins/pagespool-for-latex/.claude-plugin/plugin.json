@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-for-latex",
+  "displayName": "Pagespool for LaTeX",
+  "version": "1.0.0",
+  "description": "Get a résumé, cover letter, paper or set of slides as a PDF. Claude writes the LaTeX, or takes your .tex file or zipped project from a link, compiles it, checks the first page and the warnings, and gives you the PDF.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/latex",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "latex",
+    "latex to pdf",
+    "resume",
+    "cv",
+    "beamer"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/latex",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
