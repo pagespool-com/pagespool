@@ -1,6 +1,6 @@
-# Pagespool for KiCad
+# PCB Checker for KiCad
 
-Have a KiCad board or schematic checked before you order it. Claude runs KiCad's own design rule check or electrical rule check, sorts the findings and tells you what each one means, where it is and how to fix it in KiCad. It can also export the files a manufacturer needs. It reads your design and changes nothing in it.
+Have a KiCad PCB or schematic checked before you order the circuit board. Claude runs KiCad's own design rule check or electrical rule check, sorts the findings and tells you what each one means, where it is and how to fix it in KiCad. It can also export the files a manufacturer needs. It reads your design and changes nothing in it.
 
 ## What you can ask
 
