@@ -1,9 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-for-kicad",
-  "displayName": "Pagespool for KiCad",
+  "displayName": "PCB Checker for KiCad",
   "version": "1.0.0",
-  "description": "Check a KiCad board or schematic before you order it. Claude runs KiCad's own rule checks, tells you what to fix and where, and exports Gerber and drill files, a schematic PDF, a picture of the board or a parts list.",
+  "description": "Check a KiCad PCB or schematic before you order the circuit board. Claude runs KiCad's own rule checks, tells you what to fix and where, and exports Gerber and drill files, a schematic PDF, a picture of the board or a parts list.",
   "author": {
     "name": "Pagespool",
     "url": "https://pagespool.com"
