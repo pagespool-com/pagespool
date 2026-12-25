@@ -15,7 +15,7 @@ Give Claude your sources and get a reference list with in-text citations. A sour
 - The sources that were not found, with the reason
 - A note when a record looks incomplete, with what to check
 
-The styles are APA 7, MLA 9, Chicago (author-date and notes), Harvard, IEEE, Vancouver, AMA, ACS, Nature and DIN 1505-2. References also come as BibTeX, RIS or CSL-JSON, and entries you already have in one of those forms can be put into a style.
+The styles are APA 7, MLA 9, Chicago (author-date and notes), Harvard, IEEE, Vancouver, AMA, ACS, Nature, DIN 1505-2 and ABNT, the Brazilian standard, with the references in Portuguese. References also come as BibTeX, RIS or CSL-JSON, and entries you already have in one of those forms can be put into a style.
 
 A reference is as good as the record behind it, so read each one before you hand in your work. A record shows that a source exists, not that it supports what you write.
 
