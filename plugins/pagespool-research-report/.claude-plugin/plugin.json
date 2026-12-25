@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-research-report",
   "displayName": "Research Report Writer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask a question and get a short report with the source beside each figure. Claude takes your links or finds sources, reads the text of the most important PDFs and web pages, shows where they disagree and lists what it could not read.",
   "author": {
     "name": "Pagespool",
