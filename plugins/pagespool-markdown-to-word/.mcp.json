@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Pandoc": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/pandoc"
+    }
+  }
+}
