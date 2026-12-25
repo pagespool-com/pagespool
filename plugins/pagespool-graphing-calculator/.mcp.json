@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for gnuplot": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/gnuplot"
+    }
+  }
+}
