@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-tournament-bracket-maker",
+  "displayName": "Tournament Bracket Maker",
+  "version": "1.0.0",
+  "description": "Give Claude the teams or players and get a tournament bracket to print: a knockout, or a group stage with tables before it. Empty to fill in by hand, or with byes, times, courts and the results so far.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/graphviz",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "tournament bracket",
+    "bracket maker",
+    "knockout",
+    "group stage",
+    "playoffs"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/graphviz",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
