@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Chart.js": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/chartjs"
+    }
+  }
+}
