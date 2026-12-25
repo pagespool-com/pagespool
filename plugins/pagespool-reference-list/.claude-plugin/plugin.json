@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-reference-list",
   "displayName": "Reference List",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn DOIs, ISBNs, PubMed IDs, arXiv IDs and article links into a reference list with in-text citations, in APA, MLA, Chicago, IEEE and other styles, or as BibTeX or RIS. Claude names every source without a record.",
   "author": {
     "name": "Pagespool",
