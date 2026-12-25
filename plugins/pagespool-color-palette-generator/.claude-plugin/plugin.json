@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-color-palette-generator",
+  "displayName": "Color Palette Generator",
+  "version": "1.0.0",
+  "description": "Get up to eight colors that fit together, from one color or an idea. Claude says what each one is for and shows them with their hex codes on a house, in a room, on a website, a brand sheet or a wedding invitation.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/pastel",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "color palette",
+    "color scheme",
+    "hex codes",
+    "brand colors",
+    "wedding colors"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/pastel",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
