@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-sankey-diagram-maker",
+  "displayName": "Sankey Diagram Maker",
+  "version": "1.0.0",
+  "description": "Show where something comes from and where it goes, with bands as wide as their amounts. Give Claude the numbers of a budget, a job search or your energy use, and get a Sankey diagram to print or to put in a presentation.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/d3",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "sankey diagram",
+    "budget chart",
+    "money flow",
+    "energy flow",
+    "job search"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/d3",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
