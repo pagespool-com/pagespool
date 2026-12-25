@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Zint": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/zint"
+    }
+  }
+}
