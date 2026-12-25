@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for CairoSVG": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/cairosvg"
+    }
+  }
+}
