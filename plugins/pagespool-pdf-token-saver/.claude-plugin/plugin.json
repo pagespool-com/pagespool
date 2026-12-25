@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-pdf-token-saver",
+  "displayName": "PDF Token Saver",
+  "version": "1.0.0",
+  "description": "Paste the link to a PDF and ask your question. Claude reads the text, which takes about half the tokens of an attached PDF on average. For papers, long reports with page numbers, several PDFs at once, and attached scans.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/markitdown",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "save tokens",
+    "summarize pdf",
+    "usage limit",
+    "research papers"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/markitdown",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
