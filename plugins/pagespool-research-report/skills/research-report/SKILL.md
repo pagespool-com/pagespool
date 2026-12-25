@@ -18,8 +18,8 @@ Write an answer whose figures and quotes come from the text of its sources, and 
 - A PDF behind a link: `convert_pdf_link_to_markdown`, up to 8 MB.
 - A web page: read it with your own web tools. Use `convert_web_page_link_to_markdown` when you need the exact wording and got only a summary. Content that a page loads with JavaScript is missing from the result.
 - A Word file behind a link: `convert_docx_link_to_markdown`.
-- A PDF over 8 MB, or a text whose last line says that it was cut: `convert_long_pdf_link_to_markdown_file`, 200 pages a call, up to 20 MB. You get the outline, not the text: the person downloads the file within the hour and attaches it here.
-- Several PDFs left over with one run to go: offer `convert_many_pdf_links_to_markdown` with `combine` set to true. That is one run for 2 to 10 PDFs, up to 200 pages in total and 8 MB each. You don't see the text here either: the person downloads the file and attaches it.
+- A PDF over 8 MB, or a text whose last line says that it was cut: `convert_long_pdf_link_to_markdown_file`, 200 pages a call, up to 20 MB. You get the text with the number of each page, up to 140,000 characters, and the answer names the `page_range` that goes on. The next call is another run.
+- Several PDFs left over with one run to go: offer `convert_many_pdf_links_to_markdown` with `combine` set to true. That is one run for 2 to 10 PDFs, up to 200 pages in total and 8 MB each. You get the texts when all of them together fit in 140,000 characters. Otherwise the person downloads the file within the hour and attaches it here.
 
 If a site refuses the download, or your own web tools decline it, leave it. Don't look for a way around it. Look for the same report on its publisher's site, or ask the person to attach it.
 
