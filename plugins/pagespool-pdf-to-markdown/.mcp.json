@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "Pagespool for MarkItDown": {
-      "type": "http",
-      "url": "https://api.pagespool.com/mcp/markitdown"
-    }
-  }
-}
