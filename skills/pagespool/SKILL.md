@@ -7,7 +7,7 @@ compatibility: "Needs network access to https://api.pagespool.com; a tool that n
 
 # Pagespool
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 21 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser and find a website's broken links. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 35 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser and find a website's broken links. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Fourteen more draw something to print or keep, among them chess reviews with Stockfish, tournament brackets, barcode labels with Zint, crosswords, circuit diagrams, Sankey diagrams, graphs with gnuplot and Chart.js and Word documents from Markdown with Pandoc. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
 
 ## Connect
 
@@ -33,6 +33,20 @@ Pagespool runs open-source engines as connectors for Claude and as MCP servers f
   - Pagespool for Playwright: https://api.pagespool.com/mcp/playwright/
   - Pagespool for LaTeX: https://api.pagespool.com/mcp/latex/
   - Pagespool for Broken Links: https://api.pagespool.com/mcp/brokenlinks/
+  - Pagespool for Stockfish: https://api.pagespool.com/mcp/stockfish/
+  - Pagespool for Graphviz: https://api.pagespool.com/mcp/graphviz/
+  - Pagespool for Zint: https://api.pagespool.com/mcp/zint/
+  - Pagespool for FontForge: https://api.pagespool.com/mcp/fontforge/
+  - Pagespool for Dikcube: https://api.pagespool.com/mcp/dikcube/
+  - Pagespool for Litemapy: https://api.pagespool.com/mcp/litemapy/
+  - Pagespool for genxword: https://api.pagespool.com/mcp/genxword/
+  - Pagespool for Pandoc: https://api.pagespool.com/mcp/pandoc/
+  - Pagespool for pastel: https://api.pagespool.com/mcp/pastel/
+  - Pagespool for Schemdraw: https://api.pagespool.com/mcp/schemdraw/
+  - Pagespool for D3: https://api.pagespool.com/mcp/d3/
+  - Pagespool for gnuplot: https://api.pagespool.com/mcp/gnuplot/
+  - Pagespool for Chart.js: https://api.pagespool.com/mcp/chartjs/
+  - Pagespool for CairoSVG: https://api.pagespool.com/mcp/cairosvg/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
 
 Maintained by the Pagespool team.
