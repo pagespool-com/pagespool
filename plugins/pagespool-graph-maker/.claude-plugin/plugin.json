@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-graph-maker",
+  "displayName": "Graph Maker",
+  "version": "1.0.0",
+  "description": "Turn your numbers into a graph: lines over time with a goal, a normal range and notes, bars that compare amounts, or stacked bars that show what a total is made of. A missing reading stays a gap, and no number is changed.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/chartjs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "graph maker",
+    "line graph",
+    "line chart",
+    "bar chart",
+    "stacked bar chart"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/chartjs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
