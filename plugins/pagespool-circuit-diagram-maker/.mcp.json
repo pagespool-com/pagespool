@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Schemdraw": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/schemdraw"
+    }
+  }
+}
