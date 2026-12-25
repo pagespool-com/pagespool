@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-house-blueprints",
+  "displayName": "House Blueprints for Minecraft",
+  "version": "1.0.0",
+  "description": "Tell Claude what you want to build in Minecraft, such as a cottage, a castle or a lighthouse, and get a plan to build it from: a picture, the list of blocks and every layer from the ground up, plus a schematic file for Litematica or WorldEdit. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/litemapy",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "minecraft house",
+    "minecraft blueprints",
+    "house ideas",
+    "schematic",
+    "litematica"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/litemapy",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
