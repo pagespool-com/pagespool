@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-markdown-to-word",
+  "displayName": "Markdown to Word",
+  "version": "1.0.0",
+  "description": "Turn Markdown into a Word document. Paste notes, a README or an answer from the chat, and get a .docx file with real headings, tables, footnotes and equations that you can go on editing in Word. An EPUB book of the same text is possible too.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/pandoc",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "markdown to word",
+    "md to docx",
+    "word document",
+    "epub",
+    "pandoc"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/pandoc",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
