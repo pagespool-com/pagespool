@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for pastel": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/pastel"
+    }
+  }
+}
