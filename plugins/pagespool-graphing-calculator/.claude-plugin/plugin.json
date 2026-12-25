@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-graphing-calculator",
+  "displayName": "Graphing Calculator",
+  "version": "1.0.0",
+  "description": "Type a formula and get its graph, with zeros, high and low points and crossings calculated and marked. Several formulas can share one graph, and a formula in x and y can be drawn as a surface in 3D.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/gnuplot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "graphing calculator",
+    "graph a function",
+    "plot",
+    "3d graph",
+    "math homework"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/gnuplot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
