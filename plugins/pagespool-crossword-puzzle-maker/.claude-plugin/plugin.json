@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-crossword-puzzle-maker",
+  "displayName": "Crossword Puzzle Maker",
+  "version": "1.0.0",
+  "description": "Ask Claude for a crossword about a topic, a list of words or a person, and get a sheet to print with the grid, the clues and the answers on the last page. It works for lessons, birthdays and languages you learn.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/genxword",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "crossword maker",
+    "crossword puzzle",
+    "vocabulary",
+    "worksheet",
+    "birthday"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/genxword",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
