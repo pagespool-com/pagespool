@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for FontForge": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/fontforge"
+    }
+  }
+}
