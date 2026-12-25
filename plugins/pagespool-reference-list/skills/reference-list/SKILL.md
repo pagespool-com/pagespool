@@ -17,7 +17,7 @@ Look sources up in their published records and return a reference list that is r
 ## Pick the tool
 
 - APA, MLA or Chicago author-date: `create_apa_citation`, `create_mla_citation` or `create_chicago_citation`.
-- Another style (Chicago notes, Harvard, IEEE, Vancouver, AMA, ACS, Nature, DIN 1505-2) or BibTeX, RIS or CSL-JSON output: `cite_sources` with `style` or `output`.
+- Another style (Chicago notes, Harvard, IEEE, Vancouver, AMA, ACS, Nature, DIN 1505-2, or ABNT, whose references are in Portuguese) or BibTeX, RIS or CSL-JSON output: `cite_sources` with `style` or `output`.
 - References that already exist as BibTeX, RIS or CSL-JSON: `format_references`.
 
 If the style someone needs isn't there, say so and let them choose from the list.
