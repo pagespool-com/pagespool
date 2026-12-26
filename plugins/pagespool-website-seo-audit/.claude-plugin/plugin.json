@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-website-seo-audit",
+  "displayName": "Website SEO Audit",
+  "version": "1.0.0",
+  "description": "Find out what keeps your website from showing up well on Google. Claude checks your site page by page, tells you the one thing to fix first, and writes new titles and descriptions that you can paste in.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/siteone-crawler",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "seo audit",
+    "seo checker",
+    "website audit",
+    "meta description",
+    "not showing up on google"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/siteone-crawler",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
