@@ -21,6 +21,7 @@ Claude reads an attached PDF of up to 100 pages as text and as a picture of each
 
 - Use a link, in a new chat. A PDF that you have already attached has used its tokens, and converting it saves nothing.
 - Claude takes only the text from an attached PDF of more than 100 pages, so don't count on this saving there.
+- Claude can open many PDF links without this plugin. In our test chats, run in Claude Code, that took about as many tokens as the plugin did. We haven't measured it in the Claude app.
 - We measured no saving for web pages.
 - For a PDF that you use again and again, Anthropic suggests [a project](https://support.claude.com/en/articles/9797557-usage-limit-best-practices), where reused content counts less.
 
