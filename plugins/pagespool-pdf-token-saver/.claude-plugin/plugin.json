@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-pdf-token-saver",
   "displayName": "PDF Token Saver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Paste the link to a PDF and ask your question. Claude reads the text, which takes about half the tokens of an attached PDF on average. For papers, long reports with page numbers, several PDFs at once, and attached scans.",
   "author": {
     "name": "Pagespool",
