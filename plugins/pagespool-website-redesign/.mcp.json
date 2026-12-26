@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Website Screenshots": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/websitescreenshots"
+    }
+  }
+}
