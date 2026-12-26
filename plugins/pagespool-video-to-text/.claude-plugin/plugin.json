@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-video-to-text",
+  "displayName": "Video to Text",
+  "version": "1.0.0",
+  "description": "Transcribe a video to text and get a clean, readable transcript with times and speakers, in the chat or as a file. Subtitles too, if you ask for them. Attach the video or link to the file.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/video-transcription",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "video to text",
+    "transcribe video",
+    "transcript",
+    "subtitles",
+    "speech to text"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/video-transcription",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
