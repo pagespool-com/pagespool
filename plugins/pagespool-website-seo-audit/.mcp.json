@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for SiteOne Crawler": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/siteone"
+    }
+  }
+}
