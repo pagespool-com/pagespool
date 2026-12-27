@@ -21,7 +21,7 @@ Claude asks you for the facts it needs, such as employers, dates and sources. Re
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A finished PDF takes one run, and so does each new version. A call that returns no PDF uses none. If your own file or project compiles with errors, you still get the PDF, and that is a run. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. A finished PDF takes one run, and so does each new version. A call that returns no PDF uses none. If your own file or project compiles with errors, you still get the PDF, and that is a run. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 LaTeX code can be up to 256 KB, a .tex file up to 2 MB, a zipped project and the PDF up to 25 MB each. A run gets 40 seconds. The compilers are pdfLaTeX and XeLaTeX, not LuaLaTeX.
 
