@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for 3D Terrain": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/terrain"
+    }
+  }
+}
