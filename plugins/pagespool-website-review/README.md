@@ -21,7 +21,7 @@ The review covers what the two pictures show. It has no scores, and it doesn't m
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector, and each screenshot is one run, so a full review uses both. A page gets 45 seconds to load. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. Each screenshot is one run, so a full review takes two. A page gets 45 seconds to load. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
