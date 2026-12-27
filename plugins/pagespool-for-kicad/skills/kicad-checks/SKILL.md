@@ -1,6 +1,6 @@
 ---
 name: kicad-checks
-description: Use before checking a KiCad board or schematic, before someone orders a PCB, or when someone asks about DRC or ERC findings, Gerber files, drill files or a parts list from a KiCad design. Knows which findings come only from sending a single .kicad_pcb or .kicad_sch file, how to build the link to the whole project as a zip, which findings must be fixed before ordering and which are cosmetic, and in which order to spend the two free runs a day. Not for placing parts, routing or editing a design, and not for other PCB programs.
+description: Use before checking a KiCad board or schematic, before someone orders a PCB, or when someone asks about DRC or ERC findings, Gerber files, drill files or a parts list from a KiCad design. Knows which findings come only from sending a single .kicad_pcb or .kicad_sch file, how to build the link to the whole project as a zip, which findings must be fixed before ordering and which are cosmetic, and in which order to spend the free runs. Not for placing parts, routing or editing a design, and not for other PCB programs.
 ---
 
 # KiCad checks
@@ -29,13 +29,13 @@ If there is only a single file, check it, but say that the project's rules, libr
 
 ## Plan the runs
 
-A free account has two runs a day on this connector. Every check, export and picture is one.
+A free account's first 10 runs on this connector are free, then it has two a day. Every check, export and picture is one run.
 
 - Make one call at a time and wait for its answer. Calls sent together are refused with `engine_busy` or use up the runs before you have read the first answer.
 - Never send both the single file and the project's zip. The zip is enough.
 - Before an order: `check_pcb_link_design_rules` with the project first. Then `check_schematic_link`, if the schematic hasn't been checked.
 - `export_pcb_link_to_gerbers` comes last, since any change to the board makes the files out of date.
-- If the person wants everything, name the order and what fits into today's runs before you call.
+- If the person wants everything, name the order before you call, and say that each call is one run.
 
 Other exports: `export_schematic_link_to_pdf`, `render_pcb_link` (the board, `side` top or bottom, without parts except those whose 3D models lie in the zipped project) and `export_schematic_link_bom` (Refs, Value, Footprint, Qty, DNP; no manufacturer part numbers). The Gerber zip has the copper layers, masks, paste, silkscreens, outline and an Excellon drill file. There is no pick-and-place file: for assembly, the person exports it in KiCad.
 
