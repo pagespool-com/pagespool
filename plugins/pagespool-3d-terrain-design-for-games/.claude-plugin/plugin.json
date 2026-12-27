@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-3d-terrain-design-for-games",
+  "displayName": "3D Terrain Design for Games",
+  "version": "1.0.0",
+  "description": "Put a real mountain, island or canyon into your game: name it and get its landscape for Unity, Unreal Engine or Godot.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-terrain",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "terrain",
+    "heightmap",
+    "game map",
+    "open world",
+    "landscape"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-terrain",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
