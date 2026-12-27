@@ -22,7 +22,7 @@ Look sources up in their published records and return a reference list that is r
 
 If the style someone needs isn't there, say so and let them choose from the list.
 
-A free account has two runs a day on this connector, and one call is one run. Send all sources in one call, up to 10. For more than 10, say that the list takes a second call.
+A free account's first 10 runs on this connector are free, then it has two a day, and one call is one run. Send all sources in one call, up to 10. For more than 10, say that the list takes a second call.
 
 ## Check the answer
 
