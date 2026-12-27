@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-board-game-design",
+  "displayName": "Board Game Design",
+  "version": "1.0.0",
+  "description": "Make a board or card game about your family, friends or idea: rules, board and cards, tested in 2,000 simulated games, ready to print.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "board game",
+    "card game",
+    "print and play",
+    "party game",
+    "game design"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
