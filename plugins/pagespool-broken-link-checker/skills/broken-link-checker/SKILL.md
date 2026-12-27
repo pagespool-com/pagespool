@@ -9,7 +9,7 @@ Find the dead links of a public website and turn them into a short list of repai
 
 ## Choose the check
 
-You need one public link. If there is none, ask for it. A free account has two runs a day on this connector, and each check is one run, so choose before you call:
+You need one public link. If there is none, ask for it. A free account's first 10 runs on this connector are free, then it has two a day. Each check is one run, so choose before you call:
 
 - A whole website: `check_website_links` with its start page. Don't check the start page alone first; the website check includes it.
 - A part of it: `check_website_links` with the section's address, such as `https://example.com/blog/`. It covers the pages beneath that address.
@@ -43,7 +43,7 @@ Suggest a replacement address only after you have opened it with web fetch and s
 1. One sentence with the numbers: pages read, addresses checked, broken links. If nothing is broken, say so in that sentence and leave out the repairs.
 2. The repairs, those that most visitors meet first: menu and footer, then the start page, then the rest. For each, say where it is (the page and the link's text), what is wrong and what to do. From about five repairs on, use a table.
 3. Not checked: how many links and on which websites. They need a click in a browser.
-4. Not covered, if `finished` is false: `stopped_by` names the limit, which is 200 pages, 2,000 addresses or about 45 seconds. Name a section worth the next run, taken from the addresses in the answer, and ask before you use a run on it.
+4. Not covered, if `finished` is false: `stopped_by` names the limit, which is 200 pages, 2,000 addresses or about 45 seconds. Name a section worth the next run, taken from the addresses in the answer. Before you check several sections, say that each one is a run.
 
 The answer doesn't list the pages that were read, so don't call a section clean after a check that stopped early. Pages behind a login are never covered.
 
