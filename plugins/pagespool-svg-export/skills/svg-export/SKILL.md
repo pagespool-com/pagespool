@@ -1,19 +1,25 @@
 ---
 name: svg-export
-description: Use before drawing or converting an SVG that has to become a PNG, PDF or EPS file, for example a logo, icon, badge, sticker, label, sign or diagram, or when an exported SVG came out black, without its text or in the wrong font. Knows which SVG colors, fonts and elements Inkscape drops or turns black without a warning, which size and format suit screen or print, and how to spend the two free runs a day. Not for photos, for tracing a picture into shapes or for operating the Inkscape program on a computer.
+description: Use when someone wants a logo, icon, badge, sticker or label designed, for a business, app, club, family or event, or wants an SVG turned into a PNG, PDF or EPS file. Not for photos or for tracing a picture.
 ---
 
 # SVG export
 
-Draw or take an SVG, export it with Inkscape, and hand over a file that looks as it was meant to.
+## Make it first, then ask
 
-## Ask, then assume
+Hand over a finished version in your first answer, even when the request is one line. Use a placeholder name where none was given, and choose style and colors yourself. Say what you assumed, and only then ask what to change. Draw original marks, not a copy of an existing brand.
 
-Ask, in one message, only for what the drawing can't do without: the exact words on it, and where it will be used. Assume the rest and say what you assumed. Draw original marks, not a copy of an existing brand.
+## Where each file is made
+
+- SVG and PNG: in your own workspace, with a renderer there such as `rsvg-convert` or CairoSVG. This needs no account and no connector.
+- PDF and EPS for print, with the text as paths, and any export of an SVG behind a public link: this plugin's connector, which runs Inkscape.
+- PNG when you have no workspace to make files in: the connector.
+
+If the connector is missing or not signed in, still deliver the SVG and the PNG, and say in one sentence that print files need the connector on this plugin's page.
 
 ## Write SVG that survives the export
 
-These go wrong without any warning in the answer:
+Inkscape gets these wrong without a warning. Avoid them from the start:
 
 | In the SVG | Result | Write instead |
 |---|---|---|
@@ -26,7 +32,7 @@ These go wrong without any warning in the answer:
 
 Class rules in a `<style>` block and text on a path work. A linked picture shows as a red cross and counts in `missing_images`: embed it as a data: URI.
 
-Fonts on the server: Liberation Sans, Serif and Mono (same widths as Arial, Times New Roman and Courier New), Carlito (as Calibri), Caladea (as Cambria), DejaVu, Noto, Noto CJK, Open Sans, Roboto, Lato. Any other font, such as Poppins, Montserrat, Georgia or Inter, is replaced and the answer doesn't say so. Name one from the list in the code. If the person asked for a font that isn't there, don't stop to ask: finish the file in the closest one, and say at hand-over which one you used and that their own font needs the SVG code and a computer that has it. Never spend a run on testing a font, and don't fetch a font's outlines from the web.
+The connector has these fonts: Liberation Sans, Serif and Mono (same widths as Arial, Times New Roman and Courier New), Carlito (as Calibri), Caladea (as Cambria), DejaVu, Noto, Noto CJK, Open Sans, Roboto, Lato. It replaces any other font, such as Poppins, Montserrat or Inter, and doesn't say so. If the person asked for a font you don't have, use the closest one, and say at hand-over which one it is and that their own font needs the SVG and a computer that has it. Never spend a run on testing a font, and don't fetch a font's outlines from the web.
 
 Also:
 
@@ -35,43 +41,39 @@ Also:
 - For print, give the root its size in mm with a matching viewBox, such as `width="80mm" height="80mm" viewBox="0 0 80 80"`. Without a unit, 1 unit is 1/96 inch, and the PDF page has the drawing's own size. If the piece is cut to size, add 3 mm of bleed on each side: the page is 6 mm wider and higher, the background runs to its edge, and the text stays well inside the cut.
 - Keep a logo to a few shapes and colors, still legible at 32 pixels.
 
-Check an SVG you were given for the same faults. If its text is in the chat, correct it and send it as code.
+Correct the same faults in an SVG you were given.
 
-## Choose the export
+## Export with the connector
 
-- SVG code you wrote, or an attached SVG whose text you can read, up to 256 KB: `convert_svg_code_to_png`, `convert_svg_code_to_pdf`, `convert_svg_code_to_eps`.
-- A public link to an .svg file: `convert_svg_link_to_png`, `convert_svg_link_to_pdf`, `convert_svg_link_to_eps`. On GitHub, use the raw link.
-- A larger attached file: `convert_local_svg_to_png` and its PDF and EPS twins, if they take the file. Otherwise ask for a public link, and say that anyone with that link can open the file.
+- SVG code you wrote, or an attached SVG whose text you can read, up to 256 KB: `convert_svg_code_to_pdf` and its EPS and PNG twins.
+- A public link to an .svg file: `convert_svg_link_to_pdf` and its twins. On GitHub, use the raw link.
+- A larger attached file: `convert_local_svg_to_pdf` and its twins, if they take the file. Otherwise ask for a public link, and say that anyone with it can open the file.
+- A .svgz isn't read; ask for the plain .svg.
 
-A .svgz isn't read; ask for the plain .svg.
+A free account has two runs a day on this connector, and each export is one. You can't see a PDF or an EPS, so check the drawing as a PNG in your workspace and export only the final version. Without a workspace, spend the first run on a PNG and the second on the print file. Make an EPS only when a print shop or a layout program asks for it.
 
-A free account has two runs a day on this connector, and each export is one. Keep the last run for the file the person asked for:
-
-- For the screen: one PNG at the largest size needed, since it scales down well. The second run stays free for a correction.
-- For print: a PNG first, since only its answer contains the picture; you can't see a PDF or an EPS. Correct what is off in the code, then export the PDF with the second run. If only one run is left today, export the PDF directly.
-- EPS only when a print shop or a layout program asks for it.
-
-Options: `width` and `height` from 1 to 8000 pixels, up to 40 megapixels; one of them keeps the proportions. `background` is a color as `#rrggbb`; without it the background stays transparent. For a print shop or a logo, set `text_as_paths` to true, so that the PDF or EPS needs no font. Its text can then no longer be selected.
+Options: `width` and `height` from 1 to 8000 pixels, up to 40 megapixels; one of them keeps the proportions. `background` is a color as `#rrggbb`; without it the background stays transparent. For a logo or a print shop, set `text_as_paths` to true: the PDF or EPS then needs no font, and its text can't be selected.
 
 ## Check before you hand it over
 
+Look at the PNG:
+
 - Nothing is black that should have a color.
 - No text is cut off or missing, and the words are spelled as asked.
-- `missing_images` is 0.
+- After an export, `missing_images` is 0.
 
-If something is off, correct the code before the next export. If no run is left, name the fault and give the corrected code instead of calling the file finished.
+Correct what is off before you export or hand over. If a print file is wrong and no run is left, name the fault.
 
 ## Hand it over
 
-1. The download link, which works for 60 minutes. Tell the person to save the file now. Anyone with the link can download it.
-2. The size, the font and your assumptions. For print, say that the colors are RGB, not CMYK, and give the finished size and the 3 mm bleed, so that the person can tell the print shop.
-3. For a drawing you made or corrected, the complete SVG code in a code block, so that it outlives the link.
+1. The SVG and the PNG as files. If you can't send files, or the person asked for code, the complete SVG code in a code block.
+2. For an export, the download link, which works for 60 minutes. Tell the person to save the file now, and that anyone with the link can download it.
+3. The size, the font and your assumptions. For print, say that the colors are RGB, not CMYK, and give the finished size and the 3 mm bleed, so that the person can tell the print shop.
 
-## When it doesn't work
+## When an export doesn't work
 
 - `unreadable_drawing`: the XML is damaged. Repair it and send it again; a failed call uses no run.
 - `picture_too_large`: ask for a smaller `width` or `height`.
 - `too_complex` or `engine_timeout`: use fewer objects and filter effects.
 - `engine_busy`: send the same drawing again in a moment.
-- Today's runs are used up: pass that on in one sentence, don't call again, and give the SVG code, which opens in a browser and in Inkscape.
-- The tools are missing: the person has to connect the connector on this plugin's page first.
+- Today's runs are used up: pass that on in one sentence, don't call again, and hand over the SVG and the PNG.
