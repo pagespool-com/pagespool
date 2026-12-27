@@ -19,7 +19,7 @@ Strength isn't calculated. Don't use a part where people's safety depends on it.
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A finished part takes one run, and so does each new version; code with an error uses none. A run gets 40 seconds, and a model can be up to 25 MB. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. A finished part takes one run, and so does each new version; code with an error uses none. A run gets 40 seconds, and a model can be up to 25 MB. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
