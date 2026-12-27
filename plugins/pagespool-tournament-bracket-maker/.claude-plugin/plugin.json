@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-tournament-bracket-maker",
   "displayName": "Tournament Bracket Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give Claude the teams or players and get a tournament bracket to print: a knockout, or a group stage with tables before it. Empty to fill in by hand, or with byes, times, courts and the results so far.",
   "author": {
     "name": "Pagespool",
