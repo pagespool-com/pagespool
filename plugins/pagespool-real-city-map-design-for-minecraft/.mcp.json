@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for Arnis": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/arnis"
+    }
+  }
+}
