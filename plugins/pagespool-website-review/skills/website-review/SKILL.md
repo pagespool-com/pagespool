@@ -11,7 +11,7 @@ Look at a public web page the way a first-time visitor sees it, and say what to 
 
 - You need one public link. If there is none, ask for it.
 - A page behind a login shows only its login screen. Tell the person, and ask for a public page or for a screenshot they take themselves.
-- A free account has two runs a day on this connector, and each screenshot is one run. A review takes both, so ask before you take a third.
+- A free account's first 10 runs on this connector are free, then it has two a day. Each screenshot is one run, so a review takes two. Before you review several pages, say how many runs that takes.
 
 ## Take the two pictures
 
