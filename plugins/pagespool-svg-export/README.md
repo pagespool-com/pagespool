@@ -21,7 +21,7 @@ Colors in the PDF and EPS are RGB. If a print shop asks for CMYK, the file has t
 
 A logo as SVG and PNG needs no account, because Claude makes both files itself. Print files and SVG files behind a link go through the connector and need a free Pagespool account. So does a PNG in a chat where Claude can't create files. Claude asks you to sign in the first time.
 
-The free account has two runs a day on this connector. Each file it exports takes one run, so a PDF and an EPS of the same drawing take both. A failed export uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+The free account's first 10 runs on this connector are free, then it has two a day. Each file it exports takes one run, so a PDF and an EPS of the same drawing take two. A failed export uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 For the connector, SVG code can be up to 256 KB and a linked SVG file up to 25 MB. A PNG from it can have up to 40 megapixels. A run gets 40 seconds. Compressed SVG (.svgz) isn't read.
 
