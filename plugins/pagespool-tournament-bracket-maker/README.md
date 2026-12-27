@@ -1,11 +1,11 @@
 # Tournament Bracket Maker
 
-Give Claude the names of your teams or players and get a sheet that shows who plays whom, to print or to send around. It works for a sports club, a school or a game night at the office.
+Give Claude the names of your teams or players and get a sheet that shows who plays whom, to print or to send around. It works for a sports club, a pub league or a game night at the office.
 
 ## What you can ask
 
 - "Make a tournament bracket for eight cornhole teams: Bag Daddies, Corn Stars, Hole Patrol, The Tossers, Sack Attack, Cornfused, Toss Bosses and Dirty Baggers. Quarterfinals on Saturday at 10:00, 10:30, 11:00 and 11:30, semifinals at 1:00 and 1:30, final at 3:00."
-- "Make the plan for our youth soccer day, with two groups of four, the first two of each group in the semifinals and a game for third place. Group A: Foxes, Hawks, Lions, Bears. Group B: Sharks, Eagles, Wolves, Tigers. There is one field, we start at 9:00, and each game takes 15 minutes."
+- "Make the plan for our company soccer day, with two groups of four, the first two of each group in the semifinals and a game for third place. Group A: Foxes, Hawks, Lions, Bears. Group B: Sharks, Eagles, Wolves, Tigers. There is one field, we start at 9:00, and each game takes 15 minutes."
 - "Update our darts bracket with these results. The draw was Mia, Tom, Raj, Ella, Sam, Zoe, Leo, Ida, first against second and so on. Mia beat Tom 3-1, Ella beat Raj 3-2, Sam beat Zoe 3-0 and Ida beat Leo 3-2. In the first semifinal Ella beat Mia 3-1."
 
 ## What you get
