@@ -1,12 +1,12 @@
 # Circuit Diagram Maker
 
-Describe a circuit in your own words and get its diagram with the usual symbols, for a lesson, a report or the project on your desk.
+Describe a circuit in your own words and get its diagram with the usual symbols, for a report, a manual or the project on your desk.
 
 ## What you can ask
 
 - "Draw a circuit diagram with a 9 V battery, a switch, a 330 ohm resistor and a red LED."
 - "Draw the wiring of my parking helper: an Arduino Uno with an HC-SR04 distance sensor, trigger on D9 and echo on D10, a green LED on D4 and a red LED on D5, each with 220 ohms, and a buzzer on D6."
-- "Draw a circuit for my physics class: a 12 V battery with a 100 ohm resistor in series, followed by two branches side by side, a 220 ohm resistor and a lamp."
+- "Draw a circuit with a 12 V battery with a 100 ohm resistor in series, followed by two branches side by side, a 220 ohm resistor and a lamp."
 - "Show how one lamp is switched from two places."
 
 ## What you get
@@ -15,7 +15,7 @@ Describe a circuit in your own words and get its diagram with the usual symbols,
 - US or European symbols
 - Simple loops with branches, and circuits with chips, modules, transistors, relays, amplifiers, transformers and rectifiers
 - A list of the parts to buy, with how many of each, if you want one
-- A few lines under the drawing, such as how the circuit works or the steps of a lesson
+- A few lines under the drawing, such as how the circuit works or what to watch out for
 - A list of the connections in the chat, to compare with your description
 
 ## What it can't do
