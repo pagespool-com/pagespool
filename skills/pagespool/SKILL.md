@@ -7,7 +7,7 @@ compatibility: "Needs network access to https://api.pagespool.com; a tool that n
 
 # Pagespool
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 36 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser, find a website's broken links and check its SEO. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Fourteen more draw something to print or keep, among them chess reviews with Stockfish, tournament brackets, barcode labels with Zint, crosswords, circuit diagrams, Sankey diagrams, graphs with gnuplot and Chart.js and Word documents from Markdown with Pandoc. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 38 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser, find a website's broken links, check its SEO, read its colors, fonts and spacing, and make 3D terrain of real places. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Fourteen more draw something to print or keep, among them chess reviews with Stockfish, tournament brackets, barcode labels with Zint, crosswords, circuit diagrams, Sankey diagrams, graphs with gnuplot and Chart.js and Word documents from Markdown with Pandoc. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
 
 ## Connect
 
@@ -48,6 +48,8 @@ Pagespool runs open-source engines as connectors for Claude and as MCP servers f
   - Pagespool for Chart.js: https://api.pagespool.com/mcp/chartjs/
   - Pagespool for CairoSVG: https://api.pagespool.com/mcp/cairosvg/
   - Pagespool for SiteOne Crawler: https://api.pagespool.com/mcp/siteone/
+  - Pagespool for 3D Terrain: https://api.pagespool.com/mcp/terrain/
+  - Pagespool for Website Styles: https://api.pagespool.com/mcp/dembrandt/
 - A tool that needs an account asks you to sign in; an API key in the `X-API-Key` header works instead. The Claude Code plugin reads it from `PAGESPOOL_API_KEY`.
 
 Maintained by the Pagespool team.
