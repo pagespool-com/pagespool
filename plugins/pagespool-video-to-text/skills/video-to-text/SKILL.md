@@ -13,7 +13,7 @@ If the transcription tools are missing, tell the person how to connect: open cla
 - Set `speaker_labels: true` for a conversation, not for a talk.
 - Call `get_transcript` until it is done. Meanwhile, look at frames of an attached video and take the spelling of names and terms from them.
 - Too large: send its sound (`ffmpeg`, `-vn -ac 1 -b:a 48k`).
-- If a free run ended after ten minutes, send the next ten as the day's second run and add ten minutes to their times. Install no speech model.
+- If a free run ended after ten minutes, send the next ten as another run and add ten minutes to their times. Before a longer series, say that each part is one run. Install no speech model.
 
 ## Write the transcript
 
