@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-broken-link-checker",
   "displayName": "Broken Link Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find the broken links and missing images of your website, or of one page, and get a short list of repairs. Claude groups the dead links by cause and tells you for each where it is, what is wrong and what to do.",
   "author": {
     "name": "Pagespool",
