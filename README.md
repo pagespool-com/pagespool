@@ -2,7 +2,7 @@
 
 **Connectors for Claude and MCP servers: transcription, citations, audio, video, image and ebook conversion, screenshots, documents to Markdown and PDF.**
 
-Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 38 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser, find a website's broken links, check its SEO, read its colors, fonts and spacing, and make 3D terrain of real places. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Fourteen more draw something to print or keep, among them chess reviews with Stockfish, tournament brackets, barcode labels with Zint, crosswords, circuit diagrams, Sankey diagrams, graphs with gnuplot and Chart.js and Word documents from Markdown with Pandoc. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
+Pagespool runs open-source engines as connectors for Claude and as MCP servers for other agents, 39 in all. They transcribe audio and video, format citations, convert audio, video, images and ebooks, take website screenshots, check KiCad circuit boards, turn OpenSCAD code into 3D models, export SVG drawings with Inkscape, compile LaTeX to PDF, test public web pages in a Playwright browser, find a website's broken links, check its SEO, read its colors, fonts and spacing, make 3D terrain of real places and build Godot games. For documents, MarkItDown and Docling convert to Markdown, WeasyPrint and Gotenberg make PDFs, LibreOffice converts between office formats, veraPDF checks PDF/A and PDF/UA, EPUBCheck checks EPUB files and OCRmyPDF makes scans searchable. Fourteen more draw something to print or keep, among them chess reviews with Stockfish, tournament brackets, barcode labels with Zint, crosswords, circuit diagrams, Sankey diagrams, graphs with gnuplot and Chart.js and Word documents from Markdown with Pandoc. Every connector has 2 free runs a day, and Pro has unlimited runs for $9 a month.
 
 ## Use it from
 
@@ -51,6 +51,7 @@ asks you to sign in; an API key in the `X-API-Key` header works instead.
 | Pagespool for SiteOne Crawler | `https://api.pagespool.com/mcp/siteone/` |
 | Pagespool for 3D Terrain | `https://api.pagespool.com/mcp/terrain/` |
 | Pagespool for Website Styles | `https://api.pagespool.com/mcp/dembrandt/` |
+| Pagespool Game Builder for Godot | `https://api.pagespool.com/mcp/godot/` |
 
 Claude Code, one server:
 
