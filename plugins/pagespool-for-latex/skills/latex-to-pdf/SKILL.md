@@ -1,6 +1,6 @@
 ---
 name: latex-to-pdf
-description: Use before writing or compiling LaTeX, for example when someone wants a resume, CV, cover letter, paper, thesis, report or Beamer slides as a PDF, has a .tex file or an Overleaf project to compile, or is stuck on a LaTeX error. Knows which compile tool to choose, which fonts the server has, what a misleading LaTeX error points to and which mistakes cost one of the two free runs a day. Not for Word documents, and not for editing or merging PDFs that already exist.
+description: Use before writing or compiling LaTeX, for example when someone wants a resume, CV, cover letter, paper, thesis, report or Beamer slides as a PDF, has a .tex file or an Overleaf project to compile, or is stuck on a LaTeX error. Knows which compile tool to choose, which fonts the server has, what a misleading LaTeX error points to and which mistakes cost a free run. Not for Word documents, and not for editing or merging PDFs that already exist.
 ---
 
 # LaTeX to PDF
@@ -24,11 +24,11 @@ On GitHub, use the raw link, not the page that shows the file. If an attached zi
 
 A zip with several main files is refused with `several_main_files` and their paths. Call again with `main_file`.
 
-A free account has two runs a day on this connector, and each PDF is one run:
+A free account's first 10 runs on this connector are free, then it has two a day. Each PDF is one run:
 
 - The code tool refuses a source with any error. That costs no run, so fix it and call again.
 - The link and attachment tools can return a PDF despite errors, with `errors` beside it. That is a run. To repair such a document, get its text, correct it and send it as code if it needs no other files.
-- A PDF that compiles but looks wrong is a run too. Proofread the source before you send it.
+- A PDF that compiles but looks wrong is a run too. Proofread the source before you send it. A second or third version to fix what the picture shows is fine. Before a longer series, say that each version is one run.
 
 ## Write the source
 
