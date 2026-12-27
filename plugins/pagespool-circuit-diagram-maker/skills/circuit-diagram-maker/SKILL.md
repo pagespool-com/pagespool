@@ -1,6 +1,6 @@
 ---
 name: circuit-diagram-maker
-description: Use when someone wants a circuit diagram, a schematic or a wiring diagram drawn, such as a battery with a switch and an LED, resistors in series and in parallel for a physics lesson, an Arduino, ESP32 or Raspberry Pi with sensors, LEDs, a relay, a pump or a motor, a transistor or amplifier circuit, a power supply with a transformer and a rectifier, a dimmer, or a light switched from two places. Draws the parts with the usual US or European symbols, names, values and pins, each pin on the side the person wants, and if wanted a list of the parts to buy and a few lines of explanation under the drawing. In any language, as PDF, PNG and SVG. It is a drawing and simulates, calculates or checks nothing. Not for circuit boards, breadboard pictures, logic gates, the wiring plan of a house, or repairing a device.
+description: Use when someone wants a circuit diagram, a schematic or a wiring diagram drawn, such as a battery with a switch and an LED, resistors in series and in parallel, an Arduino, ESP32 or Raspberry Pi with sensors, LEDs, a relay, a pump or a motor, a transistor or amplifier circuit, a power supply with a transformer and a rectifier, a dimmer, or a light switched from two places. Draws the parts with the usual US or European symbols, names, values and pins, each pin on the side the person wants, and if wanted a list of the parts to buy and a few lines of explanation under the drawing. In any language, as PDF, PNG and SVG. It is a drawing and simulates, calculates or checks nothing. Not for circuit boards, breadboard pictures, logic gates, the wiring plan of a house, or repairing a device.
 ---
 
 # Circuit diagram maker
@@ -13,7 +13,7 @@ The tool draws what you give it and checks nothing. So the circuit has to be rig
 
 - Use the parts, values and pins that the person named. If something is missing that a circuit of this kind needs, such as the resistor for an LED or the diode across a relay's coil, add it and say so.
 - If they named no pins, choose ones that can do the job on that board and list them in your answer. Use the names printed on the board. If you don't know the pins of a module, ask, or say that they have to be compared with the board.
-- If the description contains a mistake, such as an LED without a resistor or 5 V on a 3.3 V pin, say so before or with the drawing. Draw it as asked only when the mistake is the point, as in a lesson.
+- If the description contains a mistake, such as an LED without a resistor or 5 V on a 3.3 V pin, say so before or with the drawing. Draw it as asked only when the mistake is the point.
 
 ## Two forms
 
@@ -32,7 +32,7 @@ For the second form:
 ## Words on the sheet
 
 - `parts_list` prints what to buy under the drawing, counted, such as 3 × Resistor 220 Ω with R1, R2 and R3. Set it to true when the person wants to buy or lay out the parts, and give every part a `value` then, so that they know which one to buy. Chips and boards are in the list too. What has no symbol, such as a breadboard, cables or a USB cable, goes into `text_below`. If the sheet isn't in English, `kind_names` gives a word for each type in the list, such as Widerstand for resistor.
-- `text_below` prints what the reader needs in words right under the drawing: how the circuit works, the steps of a lesson or the answer to a task. Up to about six short lines, and nothing that the picture already says. Leave it out when nobody needs it.
+- `text_below` prints what the reader needs in words right under the drawing: how the circuit works, the steps to build it or the answer to a task. Up to about six short lines, and nothing that the picture already says. Leave it out when nobody needs it.
 - `warning` is one sentence nobody may miss, in a red frame. Leave it out otherwise.
 - `paper` is letter for the United States and Canada, a4 elsewhere. If the person doesn't say where they are, go by their spelling and units.
 
