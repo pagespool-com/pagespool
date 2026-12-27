@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-video-game-studio",
+  "displayName": "Video Game Studio",
+  "version": "1.0.0",
+  "description": "Tell Claude your game idea and play it minutes later: a finished browser game with levels, sound and a real ending.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "video game",
+    "browser game",
+    "3d game",
+    "game design",
+    "html game"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
