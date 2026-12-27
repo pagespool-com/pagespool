@@ -7,7 +7,7 @@ Type a formula and see its graph, with the zeros, the high and low points and th
 - "Graph y = x^2 - 4x + 3 and y = x - 1 and mark where they cross."
 - "Graph the height of a ball, h(t) = 1.8 + 14t - 4.9t^2, with t in seconds and h in meters. Show me when it is highest and when it lands."
 - "Draw the surface z = sin(sqrt(x^2 + y^2)) in 3D, with x and y from -10 to 10."
-- "I need a worksheet for grade 11 with y = sin(x) and y = cos(x) from 0 to 2 pi, the axis marked in steps of pi/4. The second page should have no solutions on it."
+- "Graph y = sin(x) and y = cos(x) from 0 to 2 pi, with the axis marked in steps of pi/4 and a table of values."
 - "A bike rental costs $12 plus $3 an hour in one shop and $6 an hour in the other. Show me from when the first one is cheaper."
 
 ## What you get
@@ -18,7 +18,7 @@ Type a formula and see its graph, with the zeros, the high and low points and th
 - Names in words at the curves and points, and a shaded area between two curves
 - Axes with names and units, marks in parts of pi, and a table of values if you want one
 - The answer or the steps in words under the graph, if you want them
-- A second page without the solutions, for pupils
+- A second page without the solutions, if you want one
 
 ## What it can't do
 
