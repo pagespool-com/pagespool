@@ -13,7 +13,7 @@ This is a test with fixed limits. When someone wants something done on a website
 
 - You need one public link. If there is none, ask for it.
 - A page behind a login can't be tested, because the browser types no passwords. Offer to test the public part.
-- One session is one run, and a free account has two runs a day on this connector. Ask before you start a second session.
+- One session is one run. A free account's first 10 runs on this connector are free, then it has two a day. A second session to test a repair is fine. Before a longer series, say that each session is one run.
 - If the request is about a form, ask now whether you may send it once with test data. A session ends after five minutes without a step, so a question in the middle can cost the run.
 
 ## Run the test
