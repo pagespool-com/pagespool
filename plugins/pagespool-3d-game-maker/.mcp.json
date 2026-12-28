@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool Game Builder for Godot": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/godot"
+    }
+  }
+}
