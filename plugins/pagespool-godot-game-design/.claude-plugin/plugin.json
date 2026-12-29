@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-godot-game-design",
   "displayName": "Godot Game Design",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Describe a game and get it finished in Godot: a Windows program, an Android app or a web page you can send to friends.",
   "author": {
     "name": "Pagespool",
