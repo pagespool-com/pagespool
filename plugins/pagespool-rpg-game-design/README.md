@@ -24,7 +24,7 @@ Heroes, monsters and maps are small pixel figures and simple shapes. They don't 
 
 It makes no files for RPG Maker and doesn't lead a tabletop campaign. Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the progress saved in it, as long as Claude goes on with the same saved game.
 
 One test game, about a baker who wins back her town from rats, was played by an automatic player in the engine itself, from the title to its ending, in the sizes of a laptop and a phone. In a new chat a third hero was added, and it was played to its ending again. It was also played by touch in Chromium at the size of a phone up to the first round of the first fight. A second one, about monster hunters in a sunken city, was played to its ending the same way, before and after a shop was added to it. No person has played one of them to the end. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
