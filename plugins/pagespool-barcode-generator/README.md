@@ -28,7 +28,7 @@ Print at 100 percent, and hold a first page on plain paper against your label sh
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A whole list takes one run. It can hold 250 entries and 500 labels on up to 15 pages, and a longer list takes several runs. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A whole list takes one run. It can hold 250 entries and 500 labels on up to 15 pages, and a longer list takes several runs. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
