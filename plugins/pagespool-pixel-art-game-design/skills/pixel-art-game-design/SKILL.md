@@ -7,7 +7,7 @@ description: "Use when someone wants a pixel art, retro, 8-bit or 16-bit game ma
 
 The connector builds it in Godot: never download Godot, never write HTML instead.
 
-- In project.godot: viewport 320x180, window override 1280x720, stretch `viewport`, aspect `expand`, `textures/canvas_textures/default_texture_filter=0`, `theme/default_font_antialiasing=0`. In `_ready()` and on size_changed of `w`, the `get_window()`: `w.content_scale_size = w.size / maxi(1, mini(w.size.x, w.size.y) / 180)`. Play area, texts, buttons fit 180x180; trees, houses, water fill the rest. Text size 8 or 16, shadowed; accents work, no emoji or arrows.
+- In project.godot: viewport 320x180, window override 1280x720, stretch `viewport`, aspect `expand`, `textures/canvas_textures/default_texture_filter=0`, `theme/default_font_antialiasing=0`. In `_ready()` and on size_changed of `w`, the `get_window()`: `w.content_scale_size = w.size / maxi(1, mini(w.size.x, w.size.y) / 180)`. Play area, texts, buttons fit 180x180; trees, houses, water fill the rest. Text size 10 or 16, plain on dark panels: a shadow or outline smears letters this small; accents work, no emoji or arrows.
 - Sprites: equally long rows of letters, 16 colors, dark outline, shading, two frames; figures 16-32 pixels, pets 48. Keep textures in variables: made inside `_draw()` they turn white.
 - Pet: needs fall while away (`user://`), its face shows them. Farm: plant, water, sell, unlock. Dungeon: rooms, key, boss. Platformer: three 200-tile levels.
 - Title with controls, goal, end, restart. Hits flash, shake, beep.
