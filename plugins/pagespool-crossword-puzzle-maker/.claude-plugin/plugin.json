@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-crossword-puzzle-maker",
   "displayName": "Crossword Puzzle Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask Claude for a crossword about a topic, a list of words or a person, and get a sheet to print with the grid, the clues and the answers on the last page. It works for lessons, birthdays and languages you learn.",
   "author": {
     "name": "Pagespool",
