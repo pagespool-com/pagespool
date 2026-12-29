@@ -11,7 +11,7 @@ Write an answer whose figures and quotes come from the text of its sources, and 
 
 1. Collect the sources: the links the person gave, or the ones you found with your own web search. Prefer the original report or paper to an article about it.
 2. Mark the ones the answer rests on. Get their text with this connector. For the others your own web reading is enough.
-3. One source read with this connector is one run. A free account has two runs a day, runs on Pro aren't counted, and you can't see which one the person has. So read in order of importance, the source with the most figures first, and stop when the connector says that today's runs are used up.
+3. One source read with this connector is one run. A free account starts with a few free runs on this connector and then has two a day, runs on Pro aren't counted, and you can't see which one the person has. So read in order of importance, the source with the most figures first, and stop when the connector says that today's runs are used up.
 
 ## Read them
 
