@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-real-city-map-design-for-minecraft",
   "displayName": "Real City Map Design for Minecraft",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Walk down your own street in Minecraft: name a town and get a world with its real streets, houses and hills. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
   "author": {
     "name": "Pagespool",
