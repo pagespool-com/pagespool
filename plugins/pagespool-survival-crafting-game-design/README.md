@@ -6,7 +6,7 @@ Describe a survival game, and Claude writes it, plays it in the Godot engine and
 
 - "Make a survival game on an island: I collect wood and stone, craft tools and build a hut before the monsters come at night."
 - "A zombie survival game where I fortify a gas station and go out for supplies by day."
-- "Add fishing and a boat to my survival game."
+- "A 3D survival game in the snow, after my plane has crashed."
 
 ## What you get
 
