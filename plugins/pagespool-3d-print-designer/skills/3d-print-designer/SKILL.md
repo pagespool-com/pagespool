@@ -35,7 +35,7 @@ Design for printing:
 
 Call `convert_openscad_code_to_stl`, or `convert_openscad_code_to_3mf` when the person asks for 3MF. Either one returns the picture and the file in one run, so don't call `preview_openscad_code` first: it takes a run of its own. Use the preview for a look at a design without a file, or for a 2D design.
 
-A free account's first 10 runs on this connector are free, then it has two a day. Read the code through before you send it. A second or third version to fix what the picture shows is fine. Before a longer series, say that each version is one run.
+A free account starts with a few free runs on this connector and then has two a day. Read the code through before you send it. A second or third version to fix what the picture shows is fine. Before a longer series, say that each version is one run.
 
 ## Check before you hand it over
 
