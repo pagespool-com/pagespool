@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-strategy-game-design",
   "displayName": "Strategy Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a strategy game and play it: tower defense, turn-based tactics and city building.",
   "author": {
     "name": "Pagespool",
