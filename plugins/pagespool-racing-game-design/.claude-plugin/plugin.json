@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-racing-game-design",
+  "displayName": "Racing Game Design",
+  "version": "1.0.0",
+  "description": "Describe a racing or driving game and play it, with your own tracks, cars and rivals.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/game-builder-for-godot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "racing game",
+    "driving game",
+    "car game",
+    "racing game maker",
+    "race track"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/game-builder-for-godot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
