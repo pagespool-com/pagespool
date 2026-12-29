@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-simulation-game-design",
   "displayName": "Simulation Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a tycoon, farm, shop or factory game and play it, with money, upgrades and saved progress.",
   "author": {
     "name": "Pagespool",
