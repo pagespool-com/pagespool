@@ -24,7 +24,7 @@ Cars, houses and roads are built from simple shaped parts. They don't look like 
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Two test games made with this plugin, a race through a concrete city and one over a mountain road, were driven over all three laps by a test program. The second was opened in Chromium too, also upright at the size of a phone. A third one, seen from above and built for Android, was driven over all three laps as well, and again after a second track was added in a later chat. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet. A 3D game needs a graphics chip: on a computer without one it runs slowly.
 
