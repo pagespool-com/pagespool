@@ -17,7 +17,7 @@ Never download Godot: the connector has it. Third person, 3D. Own names.
 - Round minimap, M opens the whole map. Low sun, haze; at night windows, lamps, headlights. Saves.
 
 **Engine**
-- No graphics card: a slow first second is refused. Shadows from one light, six materials, no MSAA in project.godot. "too_slow": fewer of these, not a smaller world.
+- Drawing is slow here, which is no refusal. Shadows from one light, six materials, no MSAA in project.godot. "too_slow": a loop, or a script builds the world too slowly.
 - Title, bright buttons, controls, pause. Touch, from the start if DisplayServer.is_touchscreen_available(): stick, look area, buttons. Upright nothing overlaps: texts top left, map top right, arrow and distance below both, hints above the buttons. `canvas_items`, `expand`, in `_ready()` `get_window().content_scale_size = Vector2i(720, 720)`; text 24 and up; wrap only with a set width, never buttons. No emoji, arrows.
 - Never `:=`, it stops scripts: `var p: Vector3 = a[i]`.
 - New or changed: straight to `build_godot_game`, `web` unless named, keys that show play; no play test. `if OS.has_feature("editor")`: start beside what is new, for the pictures. Rebuild only for faults you see.
