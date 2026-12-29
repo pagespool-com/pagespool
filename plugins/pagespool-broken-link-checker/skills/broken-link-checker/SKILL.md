@@ -9,7 +9,7 @@ Find the dead links of a public website and turn them into a short list of repai
 
 ## Choose the check
 
-You need one public link. If there is none, ask for it. A free account's first 10 runs on this connector are free, then it has two a day. Each check is one run, so choose before you call:
+You need one public link. If there is none, ask for it. A free account starts with a few free runs on this connector and then has two a day. Each check is one run, so choose before you call:
 
 - A whole website: `check_website_links` with its start page. Don't check the start page alone first; the website check includes it.
 - A part of it: `check_website_links` with the section's address, such as `https://example.com/blog/`. It covers the pages beneath that address.
