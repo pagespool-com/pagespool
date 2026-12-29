@@ -22,7 +22,7 @@ The engine here runs Godot 4 projects made of text. It takes no C#, no add-ons, 
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 The web version of a test game was opened and played in Chromium and Firefox. The Android app of a test game works on a phone. The Windows program has not been started on a PC yet.
 
