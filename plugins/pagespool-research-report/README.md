@@ -25,7 +25,7 @@ A question about a PDF that you attach needs no plugin: Claude reads it by itsel
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector, and reading one PDF or page with it is one run. Claude's own web search and reading don't count. A download that fails uses no run.
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day, and reading one PDF or page with it is one run. Claude's own web search and reading don't count. A download that fails uses no run.
 
 | What is read | Limit |
 |---|---|
