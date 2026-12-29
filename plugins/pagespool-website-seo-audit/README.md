@@ -31,7 +31,7 @@ The check finds pages closed to Google, missing, repeated and long titles and de
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector, and each check is one run. A failed check uses none.
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day, and each check is one run. A failed check uses none.
 
 A check reads for up to 38 seconds at no more than 3 requests a second, which comes to about 100 pages, and fewer on a slow website. If your site has more, the answer says so, and you can have one section checked by giving its address, such as `https://example.com/blog/`. One check of a website runs at a time. Plans are on the [pricing page](https://pagespool.com/pricing).
 
