@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-graph-maker",
   "displayName": "Graph Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn your numbers into a graph: lines over time with a goal, a normal range and notes, bars that compare amounts, or stacked bars that show what a total is made of. A missing reading stays a gap, and no number is changed.",
   "author": {
     "name": "Pagespool",
