@@ -31,7 +31,7 @@ It recognizes 25 languages: Bulgarian, Croatian, Czech, Danish, Dutch, English, 
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. One transcription is one run.
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. One transcription is one run.
 
 | What | Limit |
 |---|---|
