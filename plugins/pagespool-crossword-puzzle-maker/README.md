@@ -28,7 +28,7 @@ Claude writes the clues, so read them once before you hand the puzzle out, above
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A puzzle takes one run, and so does a changed one. It holds 3 to 40 words. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A puzzle takes one run, and so does a changed one. It holds 3 to 40 words. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
