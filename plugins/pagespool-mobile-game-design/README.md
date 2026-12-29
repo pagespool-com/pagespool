@@ -21,7 +21,7 @@ Ask for a small game with one idea. Then say what should come next, also in a ne
 
 The engine here runs Godot 4 projects made of text. It takes no C#, no add-ons, no scripts for the editor (`@tool`) and no picture or sound files, so games are drawn in code and their sounds are made in code.
 
-The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps. There are no ads and no purchases in the games.
 
