@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-website-tester",
   "displayName": "Website Tester",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find out what is broken on your public website. Claude clicks through the menu, the main buttons and a form like a visitor, on a computer and a phone, and tells you each fault with the steps to repeat it, and what works. A test takes 15 minutes at most and never signs in or pays.",
   "author": {
     "name": "Pagespool",
