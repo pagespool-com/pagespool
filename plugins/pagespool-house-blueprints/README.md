@@ -25,7 +25,7 @@ It plans no redstone, no mobs and no signs with text. The pictures show the buil
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A plan takes one run, and a changed plan takes another one. A building can have up to 60,000 blocks and 128 blocks in one direction. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A plan takes one run, and a changed plan takes another one. A building can have up to 60,000 blocks and 128 blocks in one direction. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
