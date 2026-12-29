@@ -27,7 +27,7 @@ It makes no crosswords, sudoku or riddles to print and doesn't solve a puzzle yo
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the progress saved in it, as long as Claude goes on with the same saved game.
 
 The test games were opened in Chromium at the size of a computer and of a phone, the Android ones at the size of a phone. For five of them, with 79 levels, a second solver was written only for this test. It found the same fewest moves for every level, and an automatic player then solved all 79 with key presses, taps or drags. No person has played one of them to the end. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
