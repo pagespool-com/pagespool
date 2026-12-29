@@ -29,7 +29,7 @@ Your numbers are drawn as they are. A missing reading stays a gap, and nothing i
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A graph takes one run, and so does a changed one. It holds up to 400 readings on each line. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A graph takes one run, and so does a changed one. It holds up to 400 readings on each line. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
