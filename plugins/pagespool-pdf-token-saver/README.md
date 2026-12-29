@@ -33,7 +33,7 @@ Claude reads an attached PDF of up to 100 pages as text and as a picture of each
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector, and one call is one run. Several PDFs in one call are one run, and a call that fails uses none.
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day, and one call is one run. Several PDFs in one call are one run, and a call that fails uses none.
 
 | What is read | Limit |
 |---|---|
