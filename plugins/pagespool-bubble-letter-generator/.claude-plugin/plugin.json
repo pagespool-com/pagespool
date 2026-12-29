@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-bubble-letter-generator",
   "displayName": "Bubble Letter Generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a name, a list of names, a few words or the alphabet into bubble letters: a colored sign, graffiti style, a page to color in for each name, or letters to cut out for a wall. As a PDF to print, a picture of a single sign and an SVG for cutting machines.",
   "author": {
     "name": "Pagespool",
