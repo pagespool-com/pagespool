@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-sports-game-design",
   "displayName": "Sports Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a sports game and play it: soccer, basketball, tennis or golf, with teams, opponents and a score.",
   "author": {
     "name": "Pagespool",
