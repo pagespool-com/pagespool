@@ -50,7 +50,7 @@ Correct the same faults in an SVG you were given.
 - A larger attached file: `convert_local_svg_to_pdf` and its twins, if they take the file. Otherwise ask for a public link, and say that anyone with it can open the file.
 - A .svgz isn't read; ask for the plain .svg.
 
-A free account's first 10 runs on this connector are free, then it has two a day. Each export is one run; say so before a longer series. You can't see a PDF or an EPS, so check the drawing as a PNG in your workspace and export only the final version. Without a workspace, export a PNG first. A second or third one to fix what it shows is fine. Then export the print file. Make an EPS only when a print shop or a layout program asks for it.
+A free account starts with a few free runs on this connector and then has two a day. Each export is one run; say so before a longer series. You can't see a PDF or an EPS, so check the drawing as a PNG in your workspace and export only the final version. Without a workspace, export a PNG first. A second or third one to fix what it shows is fine. Then export the print file. Make an EPS only when a print shop or a layout program asks for it.
 
 Options: `width` and `height` from 1 to 8000 pixels, up to 40 megapixels; one of them keeps the proportions. `background` is a color as `#rrggbb`; without it the background stays transparent. For a logo or a print shop, set `text_as_paths` to true: the PDF or EPS then needs no font, and its text can't be selected.
 
