@@ -30,7 +30,7 @@ Claude writes the reason when you give none, so read it once before you print.
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A whole list takes one run and can hold up to 60 names. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A whole list takes one run and can hold up to 60 names. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
