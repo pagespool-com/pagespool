@@ -24,7 +24,7 @@ The characters and places are drawings made of simple shapes. They don't look li
 
 It makes no files for Ren'Py or Twine. Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the progress saved in it, as long as Claude goes on with the same saved game.
 
 One test game, about three siblings and a lighthouse, was played by an automatic player in the engine itself to all three endings, in the sizes of a laptop and a phone. It was also played by touch in Chromium at the size of a phone up to the second scene. A second one, a dating sim in a jazz bar, was played to all its endings the same way, and again after a fourth person with an ending of his own had been added in a new chat. No person has played one of them to the end. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
