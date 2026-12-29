@@ -14,7 +14,7 @@ No address? Ask for it in one sentence and nothing else. With an address, two st
 1. All at once: call `check_website_seo`, and open the start page with your page reader. If they ask why the site isn't on Google or doesn't rank, also open the sitemap for its oldest date, and search the web for the site's name and for what it offers.
 2. All at once: open up to five pages from the findings that customers look for first. You need them for the new texts.
 
-Then answer, without further steps. The check takes the start page for the whole website, and any other address for itself and the pages beneath it. A free account has two checks a day, so send the same address again only after the site has changed.
+Then answer, without further steps. The check takes the start page for the whole website, and any other address for itself and the pages beneath it. A free account starts with a few free checks on this connector and then has two a day, so send the same address again only after the site has changed.
 
 ## Answer
 
