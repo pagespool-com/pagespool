@@ -32,7 +32,7 @@ The first one works without a website of your own. The page has to be public: a 
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector, and one picture is one run. A redesign takes one, or both when Claude also looks at a second page, such as a product page. A call that fails uses none. A page gets 45 seconds to load. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day, and one picture is one run. A redesign takes one, or two when Claude also looks at a second page, such as a product page. A call that fails uses none. A page gets 45 seconds to load. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
