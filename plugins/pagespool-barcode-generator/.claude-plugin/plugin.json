@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-barcode-generator",
   "displayName": "Barcode Generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a list of products or things into barcode labels to print, with names and prices, on Avery sheets, plain paper or a label printer. Or make a Wi-Fi card, a sign with a QR code, a label for a shipping case, or one UPC, EAN or ISBN code as an SVG.",
   "author": {
     "name": "Pagespool",
