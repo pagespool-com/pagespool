@@ -11,7 +11,7 @@ Get the text of the PDF with one call, then answer from it.
 
 - Only the main idea of a paper: the abstract and the introduction are enough. Open its abstract page yourself if you can, with no call, or get the first pages with `convert_long_pdf_link_to_markdown_file` and `page_range` [1, 3].
 - A paper, a report or a book: `convert_long_pdf_link_to_markdown_file`, up to 20 MB. A mark such as `<!-- page 12 -->` starts each page, so the answer can name pages. If the person names pages or a chapter, get only those with `page_range`, such as [20, 35].
-- A PDF of one to three pages: `convert_pdf_link_to_markdown`, up to 8 MB, without page marks.
+- A PDF of one to three pages: `convert_pdf_link_to_markdown`, up to 20 MB, without page marks.
 - Several links: one call of `convert_many_pdf_links_to_markdown` with all of them. If the texts are too long for one answer, only a file comes back: then read the PDF that matters most by itself.
 - An attached scan: `convert_local_scanned_pdf_to_markdown`, three pages a call, named in `pages`.
 - An attached PDF with text: read the attachment. Converting it saves nothing. Say once, in one sentence, that a link in a new chat usually takes fewer tokens.
