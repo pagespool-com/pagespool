@@ -24,7 +24,7 @@ The figures and buildings are drawn from simple shapes. The numbers are made for
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 A test game made with this plugin, a street where you rent a plot and open a shop, was played in Chromium: customers came and paid, and the shop was still there after a reload. A test program ran the same game for five minutes and bought five upgrades; a shop that nobody looked after went broke. The test program also won a farm game built for Android in nine minutes, and in seven after seasons and a bakery were added in a later chat. A factory with belts and machines ran for twenty minutes. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
