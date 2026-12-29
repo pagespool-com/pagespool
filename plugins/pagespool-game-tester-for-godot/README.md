@@ -22,7 +22,7 @@ The engine here runs Godot 4 projects made of text. It takes no C#, no add-ons, 
 
 It doesn't see your project: scenes, scripts and pictures that you don't paste are replaced by simple ones for the test. One test plays up to 20 seconds, with key presses that Claude plans beforehand, so it doesn't replace people who play your game. The test has no network.
 
-A repaired game that Claude made here comes for the same system as before: Windows, web or Android. The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+A repaired game that Claude made here comes for the same system as before: Windows, web or Android. The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Two scripts were tested this way before this plugin was published: an enemy that walked through walls and a spawner that didn't stop after the last wave. In both the fault showed in the test, and the changed script passed the same test. Then two whole games were pasted, one with three faults built in on purpose and one with seven that beginners often make. All ten were found.
 
