@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-3d-terrain-design-for-games",
   "displayName": "3D Terrain Design for Games",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Put a real mountain, island or canyon into your game: name it and get its landscape for Unity, Unreal Engine or Godot.",
   "author": {
     "name": "Pagespool",
