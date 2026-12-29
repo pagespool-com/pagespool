@@ -6,7 +6,7 @@ Describe a shooter or a tank battle, and Claude writes it, plays it in the Godot
 
 - "Make a realistic tank game: I drive one tank through a ruined village and fight other tanks."
 - "A top-down shooter where I aim with the mouse, fight waves of robots and pick an upgrade after each wave."
-- "Add a boss and a flamethrower to my shooter."
+- "A first-person shooter on a space station against aliens."
 
 ## What you get
 
