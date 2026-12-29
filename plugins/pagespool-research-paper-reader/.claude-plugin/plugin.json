@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-research-paper-reader",
   "displayName": "Research Paper Reader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give links to research papers and get what they say, compared side by side, with page numbers.",
   "author": {
     "name": "Pagespool",
