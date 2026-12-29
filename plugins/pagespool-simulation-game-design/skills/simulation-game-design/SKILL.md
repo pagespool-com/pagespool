@@ -11,7 +11,7 @@ The connector builds it in Godot; never download it. New or changed, straight to
 - First sale after 5 seconds, first purchase before 20, next goal in sight.
 - Prices and incomes in one table, reckoned beforehand: for ten minutes, 15 to 60 seconds between purchases.
 - A choice under pressure: rent, price against queue, staff or stock. Broke after a warning.
-- Every upgrade is seen. Every minute something happens: rush hour, breakdown, big order.
+- Every upgrade is seen. Sales, purchases and bills sound, made in code, with a button for silence. Every minute something happens: rush hour, breakdown, big order.
 - Factory: grid, belts laid by dragging, turn, remove; a stopped machine says why.
 - Pause, 1x, 2x, 4x. Saves every 10 s in `user://`.
 - Stretch `canvas_items`, aspect `expand`, `get_window().content_scale_size = Vector2i(720, 720)`; buttons 64 px high, text from 22.
