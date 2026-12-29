@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-3d-home-design",
+  "displayName": "3D Home Design",
+  "version": "1.0.0",
+  "description": "Describe your house and walk through it in 3D: rooms, windows, furniture and the light at any hour.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/game-builder-for-godot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "3d home design",
+    "house design",
+    "interior design",
+    "room planner",
+    "3d walkthrough"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/game-builder-for-godot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
