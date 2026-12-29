@@ -25,7 +25,7 @@ It doesn't play against you or make up puzzles, and Claude won't use it for a ga
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A game takes one run, and so does a PDF of up to twelve positions. A page with written explanations takes a second one, because Claude writes them from the first result. A game can have up to 150 moves a side, and a run gets 40 seconds. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A game takes one run, and so does a PDF of up to twelve positions. A page with written explanations takes a second one, because Claude writes them from the first result. A game can have up to 150 moves a side, and a run gets 40 seconds. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
