@@ -15,7 +15,7 @@ Never download Godot: the connector has it. One small, dense place, a goal of th
 - Wet ground, calm water: the scene mirrored below a half-clear surface with a normal map. Sea: vertex waves, two moving normal maps, foam.
 
 **Engine**
-- No graphics card: a slow first second is refused, shaders cost most. Five materials, shadows from one light, ambient light from a color, reflected_light_source disabled, no SSAO, no loop in a fragment shader, no list searched for each plant, no MSAA in project.godot (in code, unless the video adapter is "llvmpipe"). "too_slow": fewer of these, never a coarser picture.
+- Drawing is slow here, which is no refusal; shaders cost most. Five materials, shadows from one light, ambient light from a color, reflected_light_source disabled, no SSAO, no loop in a fragment shader, no list searched for each plant, no MSAA in project.godot (in code, unless the video adapter is "llvmpipe"). "too_slow": a loop, or a script builds the scene too slowly, never a reason for a coarser picture.
 - `renderer/rendering_method="gl_compatibility"`: players see these pictures.
 - Title, bright buttons, controls, pause. Touch: stick, look area. `canvas_items`, `expand`, in `_ready()` `get_window().content_scale_size = Vector2i(720, 720)`; text 24 and up; wrap only with a set width, never buttons. No emoji, arrows.
 - Never `:=`, it stops scripts: `var p: Vector3 = a[i]`.
