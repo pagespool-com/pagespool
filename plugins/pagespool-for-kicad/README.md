@@ -22,7 +22,7 @@ A clean check means that the design follows its own rules. It doesn't show that 
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. Each check, export or picture takes one run, and a failed call uses none. A file or zipped project can be up to 25 MB, with one board in it. KiCad 10 runs the checks: it opens files from older versions, but not from a newer one. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. Each check, export or picture takes one run, and a failed call uses none. A file or zipped project can be up to 25 MB, with one board in it. KiCad 10 runs the checks: it opens files from older versions, but not from a newer one. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
