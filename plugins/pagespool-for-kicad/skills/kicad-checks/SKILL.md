@@ -29,7 +29,7 @@ If there is only a single file, check it, but say that the project's rules, libr
 
 ## Plan the runs
 
-A free account's first 10 runs on this connector are free, then it has two a day. Every check, export and picture is one run.
+A free account starts with a few free runs on this connector and then has two a day. Every check, export and picture is one run.
 
 - Make one call at a time and wait for its answer. Calls sent together are refused with `engine_busy` or use up the runs before you have read the first answer.
 - Never send both the single file and the project's zip. The zip is enough.
