@@ -28,7 +28,7 @@ Heroes, monsters and rooms are simple drawings, in 3D simple shapes. They don't 
 
 It draws no dungeon maps for a tabletop evening and doesn't act as game master. Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the gold and upgrades saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the gold and upgrades saved in it, as long as Claude goes on with the same saved game.
 
 While the game is built, a program walks through 200 random maps and counts how many let you reach every room. It doesn't tell how hard a run is. If the game is too easy or too hard for you, say so, and Claude changes it.
 
