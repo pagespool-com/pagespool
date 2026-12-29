@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-certificate-maker",
   "displayName": "Certificate Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a list of names into certificates to print: one finished page for each person, all in the same design, with the reason, the date and lines to sign on. For a sports club, a class, a course or a team at work.",
   "author": {
     "name": "Pagespool",
