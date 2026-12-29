@@ -21,7 +21,7 @@ Claude suggests a new address for a link only after it has opened that page. Oth
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. Each check is one run. A failed check uses none. A check covers up to 200 pages and 2,000 addresses and stops after about 45 seconds, so a large website is checked one section at a time. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. Each check is one run. A failed check uses none. A check covers up to 200 pages and 2,000 addresses and stops after about 45 seconds, so a large website is checked one section at a time. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 The check runs no JavaScript, so it misses links that only a script puts on the page. It doesn't reach pages behind a login.
 
