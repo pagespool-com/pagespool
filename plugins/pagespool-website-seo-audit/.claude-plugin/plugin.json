@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-website-seo-audit",
   "displayName": "Website SEO Audit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find out what keeps your website from showing up well on Google. Claude checks your site page by page, tells you the one thing to fix first, and writes new titles and descriptions that you can paste in.",
   "author": {
     "name": "Pagespool",
