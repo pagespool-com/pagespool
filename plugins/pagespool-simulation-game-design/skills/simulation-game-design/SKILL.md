@@ -15,7 +15,7 @@ The connector builds it in Godot; never download it. New or changed, straight to
 - Factory: grid, belts laid by dragging, turn, remove; a stopped machine says why.
 - Pause, 1x, 2x, 4x. Saves every 10 s in `user://`.
 - Stretch `canvas_items`, aspect `expand`, `get_window().content_scale_size = Vector2i(720, 720)`; buttons 64 px high, text from 22.
-- Never write `:=`. Write the type: `var p: Vector2 = list[i]`. One wrong guess stops the script. Panels: set_anchors_and_offsets_preset(), never set_anchors_preset(). No arrow signs or emoji.
+- Never write `:=`. Write the type: `var p: Vector2 = list[i]`. One wrong guess stops the script. Panels: set_anchors_and_offsets_preset(), never set_anchors_preset(); two in one column share a `VBoxContainer`, because texts wrap and a panel grows. No arrow signs or emoji.
 - `project.godot` names the system: `config/description="web"`. Made before: `open_saved_godot_game`, then build only the differences for that system (none named, but `window/handheld/orientation=1`: `android`).
 
 Hand over links, controls, three fitting next steps.
