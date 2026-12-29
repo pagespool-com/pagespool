@@ -22,7 +22,7 @@ The test doesn't sign in, pay, order, book, create accounts or solve CAPTCHAs. S
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. One test session is one run. A website that fails to open uses none. A session lasts at most 15 minutes, ends after 5 minutes without a step or a click, and holds up to 150 steps, 60 page loads and 10 form submissions. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. One test session is one run. A website that fails to open uses none. A session lasts at most 15 minutes, ends after 5 minutes without a step or a click, and holds up to 150 steps, 60 page loads and 10 form submissions. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
