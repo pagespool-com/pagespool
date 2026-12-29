@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-svg-export",
   "displayName": "SVG Logo & Icon Maker",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Get a logo, icon, badge or label as a PNG, PDF or EPS file. Claude draws it as SVG, or takes an SVG you already have, exports it at the size you need and gives you the SVG code to change later.",
   "author": {
     "name": "Pagespool",
