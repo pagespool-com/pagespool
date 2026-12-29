@@ -26,7 +26,7 @@ The terrain of Mount Fuji was opened by hand in Unity, Unreal Engine, Roblox Stu
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. One landscape takes one run, and a changed one takes another. A square can be 1 to 300 km wide. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. One landscape takes one run, and a changed one takes another. A square can be 1 to 300 km wide. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
