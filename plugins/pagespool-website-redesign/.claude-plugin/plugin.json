@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-website-redesign",
   "displayName": "Website Redesign & Landing Page Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Website redesign and landing page design from a link. Claude looks at your page in a real browser and builds a new version with your own photos, prices and colors, as a finished HTML page. For a Shopify shop, you also get a section file. No site yet? Link a page you like.",
   "author": {
     "name": "Pagespool",
