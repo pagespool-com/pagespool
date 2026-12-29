@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-electrical-wiring-diagram-design",
+  "displayName": "Electrical Wiring Diagram Design",
+  "version": "1.0.0",
+  "description": "Wiring diagrams to print, from your description: panels, light switches, motors with contactors, PLCs and sensors.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/schemdraw",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "wiring diagram",
+    "electrical diagram",
+    "motor control",
+    "3-way switch",
+    "plc"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/schemdraw",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
