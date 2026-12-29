@@ -16,7 +16,7 @@ In one step:
 
 Read again, or read a product or about page, for missing prices, texts or photos. Parts that load late are missing here, so never say that the site lacks something, only that you didn't see it. Page readers return text that shop themes hide. Leave out "Sold out", "Sale" and other stock or theme labels, on the page and in your answer. Skip `capture_full_page_screenshot`: sections that fade in come out blank.
 
-A free account has two pictures a day. Take the second at `width` 390 only if the person mentions phones. Otherwise keep it for the live page. If a picture fails or is empty, build from the text and ask for a screenshot.
+A free account starts with a few free pictures on this connector and then has two a day. Take the second at `width` 390 only if the person mentions phones. Otherwise keep it for the live page. If a picture fails or is empty, build from the text and ask for a screenshot.
 
 ## Build the page
 
