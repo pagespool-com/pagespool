@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-chess-analysis",
   "displayName": "Chess Analysis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Paste a finished chess game and see where it turned. Claude has Stockfish check every move, explains the blunders and the stronger moves, and gives you a page to print with boards and a chart. Up to twelve positions or puzzles in one PDF work too.",
   "author": {
     "name": "Pagespool",
