@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-replacement-part-design-for-3d-printing",
+  "displayName": "Replacement Part Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Measure the broken part and get a new one for your 3D printer: knobs, clips, gears, battery covers, caps and feet. Claude tells you which measurements to take and designs the part as an STL file.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "replacement part",
+    "spare part",
+    "3d printing",
+    "repair",
+    "knob",
+    "gear",
+    "battery cover",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
