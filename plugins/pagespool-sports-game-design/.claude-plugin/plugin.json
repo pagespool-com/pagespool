@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-sports-game-design",
+  "displayName": "Sports Game Design",
+  "version": "1.0.0",
+  "description": "Describe a sports game and play it: soccer, basketball, tennis or golf, with teams, opponents and a score.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/game-builder-for-godot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "sports game",
+    "soccer game",
+    "basketball game",
+    "tennis game",
+    "golf game"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/game-builder-for-godot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
