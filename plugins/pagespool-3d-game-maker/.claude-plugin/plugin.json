@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-3d-game-maker",
   "displayName": "3D Game Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a 3D game and play it: racing, open world, shooter or adventure, as a web page, a Windows program or an Android app.",
   "author": {
     "name": "Pagespool",
