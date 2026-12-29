@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-electronics-case-design-for-3d-printing",
+  "displayName": "Electronics Case Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Cases for Raspberry Pi, ESP32, Arduino and your own boards, with screw posts and openings in the right places, as STL files. Say which board and what else goes in, such as a fan or a display.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "raspberry pi case",
+    "esp32 case",
+    "arduino",
+    "enclosure",
+    "project box",
+    "3d printing",
+    "electronics",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
