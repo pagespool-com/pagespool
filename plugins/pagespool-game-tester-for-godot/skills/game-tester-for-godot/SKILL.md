@@ -7,7 +7,7 @@ description: "Use when someone wants their own Godot code or game tested, played
 
 Never download Godot: the connector plays their code. Never answer from reading alone.
 
-1. **See the fault first.** `play_test_godot_project` with their code unchanged, in the smallest scene where the fault must show: a wall in the enemy's way, a floor, stand-ins for what they didn't paste. Draw a shape for everything, print the deciding values twice a second, press `keys` like a player. 5 seconds, 3D at most 4. "Sometimes": many tries in one run, first and later ones, edge and middle of a button.
+1. **See the fault first.** `play_test_godot_project` with their code unchanged, in the smallest scene where the fault must show: a wall in the enemy's way, a floor, stand-ins for what they didn't paste. Draw a shape for everything, print the deciding values twice a second, press `keys` like a player. 5 seconds, 3D at most 4. "Sometimes": many tries in one run, first and later ones, edge and middle of a button. Every call costs a run: put the cases side by side in one scene, such as one enemy with a wall and one without.
 2. **Change as little as possible**, keep their names, and run the same scene again with `project` and `changes`.
 3. Look for the next fault in the same code: second round, restart, a freed node, two keys at once, a menu opened in _input() that takes the same tap. Test it or call it unproven.
 
