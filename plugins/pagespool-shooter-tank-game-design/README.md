@@ -24,7 +24,7 @@ Tanks, soldiers and houses are built from simple shapes, in 3D and seen from abo
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Six test games of ten waves each were opened in Chromium: two tank battles, three top-down shooters and a first-person shooter. In the engine a script won the four shooters to the last wave. In the tank battles it lost in the third and in the fifth wave, so their later waves have not been played. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
