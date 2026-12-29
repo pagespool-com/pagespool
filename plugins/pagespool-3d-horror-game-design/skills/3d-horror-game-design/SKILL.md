@@ -18,7 +18,7 @@ Never download Godot: the connector has it. First person in 3D by default. Own n
 - Three one-time scares. Caught: its face, one key restarts.
 
 **Engine**
-- Large title, controls, pause, end. Mouse or arrows look. Touch: stick, look area, large buttons.
+- Title: a lit picture of its own, never black: red-lit corridor, the hunter large in the middle, name above it, texts below it, one bright button. Pause, end. Mouse or arrows look. Touch: stick, look area, large buttons.
 - `canvas_items`, `expand`, in `_ready()` `get_window().content_scale_size = Vector2i(720, 720)`; text 24 and up; wrap only with a set width, never buttons. No emoji, arrows.
 - Never `:=`, it stops scripts: `var p: Vector3 = a[i]`.
 - New or changed: straight to `build_godot_game`, `web` unless named, flashlight on; no play test, no test code. Rebuild only for visible faults.
