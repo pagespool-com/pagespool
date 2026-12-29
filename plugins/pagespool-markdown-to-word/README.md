@@ -26,7 +26,7 @@ Word can break the pages elsewhere than the picture in the chat shows. A table o
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A document takes one run, with or without the EPUB. A text can have up to 200,000 characters, about 60 printed pages. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A document takes one run, with or without the EPUB. A text can have up to 200,000 characters, about 60 printed pages. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
