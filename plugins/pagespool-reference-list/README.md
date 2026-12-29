@@ -21,7 +21,7 @@ A reference is as good as the record behind it, so read each one before you hand
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account's first 10 runs on this connector are free, then it has two a day. One run covers a list of up to 10 sources. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. One run covers a list of up to 10 sources. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
