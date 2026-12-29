@@ -24,7 +24,7 @@ On GitHub, use the raw link, not the page that shows the file. If an attached zi
 
 A zip with several main files is refused with `several_main_files` and their paths. Call again with `main_file`.
 
-A free account's first 10 runs on this connector are free, then it has two a day. Each PDF is one run:
+A free account starts with a few free runs on this connector and then has two a day. Each PDF is one run:
 
 - The code tool refuses a source with any error. That costs no run, so fix it and call again.
 - The link and attachment tools can return a PDF despite errors, with `errors` beside it. That is a run. To repair such a document, get its text, correct it and send it as code if it needs no other files.
