@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-circuit-diagram-maker",
   "displayName": "Circuit Diagram Maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a circuit and get its diagram, from a battery with an LED to an Arduino with sensors. Claude draws the parts, the values and the wires with the usual symbols, as a file to print. The drawing is not tested or checked for safety.",
   "author": {
     "name": "Pagespool",
