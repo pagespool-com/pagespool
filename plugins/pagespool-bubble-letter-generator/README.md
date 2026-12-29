@@ -25,7 +25,7 @@ No letter gets larger than a sheet of paper. Apart from ♥ and ★ it draws no 
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. The free account has two runs a day on this connector. A sign, a list of names, a set of letters to cut out and an alphabet take one run each. A sign holds up to 5 lines of 28 letters, a list up to 30 names with 250 letters together, a set or an alphabet up to 60 letters. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A sign, a list of names, a set of letters to cut out and an alphabet take one run each. A sign holds up to 5 lines of 28 letters, a list up to 30 names with 250 letters together, a set or an alphabet up to 60 letters. A call that fails uses none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
