@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-drawer-organizer-design-for-gridfinity",
+  "displayName": "Drawer Organizer Design for Gridfinity",
+  "version": "1.0.0",
+  "description": "Bins and baseplates that fit your drawer and your tools, as STL files for your 3D printer. Say how big the drawer is and what goes in, and Claude plans the grid and designs the bins.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "gridfinity",
+    "drawer organizer",
+    "3d printing",
+    "bins",
+    "baseplate",
+    "storage",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
