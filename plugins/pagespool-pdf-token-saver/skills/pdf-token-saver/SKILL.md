@@ -16,7 +16,7 @@ Get the text of the PDF with one call, then answer from it.
 - An attached scan: `convert_local_scanned_pdf_to_markdown`, three pages a call, named in `pages`.
 - An attached PDF with text: read the attachment. Converting it saves nothing. Say once, in one sentence, that a link in a new chat usually takes fewer tokens.
 
-One call is one run, and a free account has two a day.
+One call is one run. A free account starts with a few free runs on this connector and then has two a day.
 
 ## Answer
 
