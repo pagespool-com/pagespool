@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-puzzle-game-design",
   "displayName": "Puzzle Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a puzzle game and play it: your own rules, and a solver that checks the levels.",
   "author": {
     "name": "Pagespool",
