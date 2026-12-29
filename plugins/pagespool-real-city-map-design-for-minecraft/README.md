@@ -32,7 +32,7 @@ The Java Edition has to be 1.21.6 or newer, the Bedrock Edition 1.21.120 or newe
 
 ## Account and limits
 
-You need a free Pagespool account. Claude asks you to sign in the first time. Your first 10 runs on this connector are free, then you have two a day. One world takes one run, and a changed one takes another. A call that gives no world takes none. Plans are on the [pricing page](https://pagespool.com/pricing).
+You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. One world takes one run, and a changed one takes another. A call that gives no world takes none. Plans are on the [pricing page](https://pagespool.com/pricing).
 
 ## Data
 
