@@ -20,11 +20,11 @@ The first version is one place you can play in, such as one district of a city o
 
 The engine here runs Godot 4 projects made of text. It takes no C#, no add-ons, no scripts for the editor (`@tool`) and no picture or sound files, so games are drawn in code and their sounds are made in code.
 
-Cars, people and houses are built from simple shaped parts. They don't look like the games of a big studio. No names, places, figures or logos from other games are used. A world here is a few dozen blocks or a small island, not a whole country. Each addition makes the game heavier, and at some point the engine here takes too long to start it. Then nothing is built, no run is used, and Claude has to make the game lighter.
+Cars, people and houses are built from simple shaped parts. They don't look like the games of a big studio. No names, places, figures or logos from other games are used. A world here is a few dozen blocks or a small island, not a whole country. Each addition makes the game heavier. When building the world takes the engine here too long, nothing is built, no run is used, and Claude has to make the game lighter.
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Test games made with this plugin, four cities among them, were opened in Chromium, also upright at the size of a phone, and driven through the first streets. One city was made in one chat and extended in three more: with police, then a harbor district, then more cars and people and rain at night. A test program then played with the games' own keys. In one city it did eight jobs in a row, of three kinds. In the extended city it delivered a parcel, collected packages and shook off the police, but it did not manage every job. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet. A 3D game needs a graphics chip: on a computer without one it runs slowly.
 
