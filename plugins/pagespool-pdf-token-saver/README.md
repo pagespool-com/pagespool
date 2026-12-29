@@ -37,7 +37,7 @@ You need a free Pagespool account. Claude asks you to sign in the first time. Th
 
 | What is read | Limit |
 |---|---|
-| A linked PDF, as text in the chat | 8 MB |
+| A linked PDF, as text in the chat | 20 MB |
 | A long linked PDF, with page numbers | 200 pages a run, up to 20 MB |
 | 2 to 10 linked PDFs | 200 pages in total, 8 MB each |
 | An attached scan, read with OCR | 3 pages a run |
