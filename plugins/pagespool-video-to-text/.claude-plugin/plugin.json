@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-video-to-text",
   "displayName": "Video to Text",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Transcribe a video to text and get a clean, readable transcript with times and speakers, in the chat or as a file. Subtitles too, if you ask for them. Attach the video or link to the file.",
   "author": {
     "name": "Pagespool",
