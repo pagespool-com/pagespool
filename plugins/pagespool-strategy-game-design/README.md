@@ -24,7 +24,7 @@ Maps, units and buildings are drawn from simple shapes. They don't look like the
 
 It designs no board games and gives no tips for games you play elsewhere. Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the progress saved in it, as long as Claude goes on with the same saved game.
 
 One test game, a small town by a river, was played by an automatic player in the engine itself until it was won, in the sizes of a laptop and a phone; when the player did nothing, it was lost in the seventh turn. A second one, a tactics game on a hex grid, was won and lost the same way, and its first turn was also played by touch in Chromium at the size of a phone. A third one, another town, was won again after a winter and a fishing hut had been added to it in a new chat. A tower defense was won over all ten waves, and lost in the second wave when no tower was built. No person has played one of them to the end. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
