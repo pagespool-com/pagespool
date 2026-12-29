@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-holder-mount-design-for-3d-printing",
+  "displayName": "Holder & Mount Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Brackets, clips, hooks, adapters and stands that fit your measurements, as STL files. Say what it holds and where it goes: Claude designs the part, looks at it with the object in place and gives you the file.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "3d printing",
+    "holder",
+    "mount",
+    "bracket",
+    "wall mount",
+    "clip",
+    "stand",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
