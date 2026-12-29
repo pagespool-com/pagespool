@@ -24,7 +24,7 @@ Monsters, rooms and furniture are built from simple shaped parts. They don't loo
 
 Games for the web and Android can't go online, so they have no online high scores and no online multiplayer. There are no iPhone apps.
 
-The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version of it installs only after you remove the old one, and that deletes the scores and progress saved in it.
+The Windows program is not signed. Windows warns when it is started for the first time: choose "More info", then "Run anyway". The Android app is signed for testing and can't go on Google Play. A newer version installs over the old one and keeps the scores and progress saved in it, as long as Claude goes on with the same saved game.
 
 Test games were opened in Chromium, among them a dark house, two hospitals, a school, a hotel, a mine and a snowed-in cabin where a fire has to be fed. In the engine a script that knew the way got out of the house, the hospitals and the school. In the hotel and the mine it only got out while the monster was kept away from it, and in the cabin it was caught before morning. The Android app and the Windows program of a game made with this plugin have not been started on a phone or a PC yet.
 
