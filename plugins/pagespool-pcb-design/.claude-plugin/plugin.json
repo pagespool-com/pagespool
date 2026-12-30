@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-pcb-design",
+  "displayName": "PCB Design",
+  "version": "1.0.0",
+  "description": "Describe a gadget and get its circuit board: parts placed, traces routed, layout checked, with KiCad and Gerber files. Nobody checks whether the circuit does what you want, so order the smallest number first.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/kicad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "pcb design",
+    "circuit board",
+    "gerber",
+    "electronics",
+    "kicad"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/kicad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
