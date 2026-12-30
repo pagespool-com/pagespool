@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-board-game-insert-design-for-3d-printing",
+  "displayName": "Board Game Insert Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Name a board game or measure its box, and get trays, card holders and token boxes for your 3D printer that fill the box and still let the lid close.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "board game insert",
+    "board game organizer",
+    "3d printing",
+    "card tray",
+    "token tray",
+    "game storage",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
