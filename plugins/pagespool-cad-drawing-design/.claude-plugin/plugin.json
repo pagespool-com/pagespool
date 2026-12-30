@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-cad-drawing-design",
+  "displayName": "CAD Drawing Design",
+  "version": "1.0.0",
+  "description": "Describe a plate, a part or a sign and get a 2D CAD drawing with layers and dimensions, as DWG, DXF and PDF.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/cad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "cad drawing",
+    "technical drawing",
+    "laser cutting",
+    "dxf",
+    "dwg"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/cad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
