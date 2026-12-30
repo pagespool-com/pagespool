@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-desktop-pet-design",
+  "displayName": "Desktop Pet Design",
+  "version": "1.0.0",
+  "description": "Describe a pet and it lives on your Windows desktop: it walks, sleeps, follows the mouse and learns new tricks.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/game-builder-for-godot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "desktop pet",
+    "desktop companion",
+    "desktop buddy",
+    "virtual pet",
+    "windows program"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/game-builder-for-godot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
