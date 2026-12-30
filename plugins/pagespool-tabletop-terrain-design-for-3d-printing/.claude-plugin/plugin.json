@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-tabletop-terrain-design-for-3d-printing",
+  "displayName": "Tabletop Terrain Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Describe dungeon tiles, ruins or a tower and get pieces for your 3D printer that fit each other, with stone, brick and wood on them.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "tabletop terrain",
+    "dungeon tiles",
+    "3d printing",
+    "wargame terrain",
+    "model railway",
+    "ruins",
+    "stl"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
