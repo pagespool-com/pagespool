@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-competitor-analysis",
+  "displayName": "Competitor Analysis & Market Research",
+  "version": "1.0.0",
+  "description": "Paste the links to your competitors' websites and get one table: offers, prices, audience and claims, with a link to the page each entry comes from.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/markitdown",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "competitor analysis",
+    "market research",
+    "competitor pricing",
+    "price comparison",
+    "small business"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/markitdown",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
