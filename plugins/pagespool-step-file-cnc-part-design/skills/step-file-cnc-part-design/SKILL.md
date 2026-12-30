@@ -5,7 +5,7 @@ description: "Use for every part that a machine shop, a CNC mill or a lathe make
 
 # STEP file and CNC part
 
-Design it at once with `make_cad_part_with_freecad`, never with an installed CAD library. Take standard sizes (NEMA, ISO, DIN) for what is missing. A wish that can't be made as asked: build the nearest version that can and say what you changed.
+Design it at once with `make_cad_part_with_freecad`: one call checks the solid and gives the STEP file, the FreeCAD project and a picture. Take standard sizes (NEMA, ISO, DIN) for what is missing. A wish that can't be made as asked: build the nearest version that can and say what you changed.
 
 - Milled: inside corners with a radius of 3 mm or more, walls from 1.5 mm, everything reached from one or two sides. Turned: steps, bores and keyways, no square pockets.
 - Holes: clearance (M5 5.5, M6 6.6) or the tap drill (M5 4.2, M6 5.0). Threads are not in a STEP file, so they go on the drawing.
