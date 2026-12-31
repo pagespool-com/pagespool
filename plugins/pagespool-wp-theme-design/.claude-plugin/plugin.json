@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-wp-theme-design",
+  "displayName": "WP Theme Design",
+  "version": "1.0.0",
+  "description": "Describe your website and get a theme for WordPress as a ZIP to upload. Claude tries it on a test site and looks at its pages on a computer and a phone.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/wp-themes",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "WordPress",
+    "theme",
+    "block theme",
+    "child theme",
+    "website design"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/wp-themes",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
