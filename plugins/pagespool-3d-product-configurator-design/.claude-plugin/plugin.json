@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-3d-product-configurator-design",
+  "displayName": "3D Product Configurator Design",
+  "version": "1.0.0",
+  "description": "Your product in 3D on a web page: visitors turn it, choose colors, materials and sizes, and see the price.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "product configurator",
+    "3D product viewer",
+    "three.js",
+    "product page",
+    "online shop"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
