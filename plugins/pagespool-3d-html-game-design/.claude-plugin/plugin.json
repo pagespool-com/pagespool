@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-3d-html-game-design",
+  "displayName": "3D HTML Game Design",
+  "version": "1.0.0",
+  "description": "Describe a 3D game and get it as one HTML file made with three.js. Claude plays it before you do.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "HTML game",
+    "three.js",
+    "JavaScript game",
+    "3D game",
+    "browser game"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
