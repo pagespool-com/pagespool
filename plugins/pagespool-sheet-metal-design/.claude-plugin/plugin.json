@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-sheet-metal-design",
+  "displayName": "Sheet Metal Design",
+  "version": "1.0.0",
+  "description": "Describe a bracket, enclosure or tray and get its flat pattern as a DXF for cutting, with a bend table and the folded part.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/freecad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "sheet metal",
+    "flat pattern",
+    "k factor",
+    "bend allowance",
+    "press brake"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/freecad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
