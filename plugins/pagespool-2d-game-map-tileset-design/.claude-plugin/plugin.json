@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-2d-game-map-tileset-design",
+  "displayName": "2D Game Map & Tileset Design",
+  "version": "1.0.0",
+  "description": "Describe a village, dungeon or island and get it as a pixel art map with its tileset, for your 2D game in Godot, Tiled or your own engine.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/pixel-art-for-games",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "tileset",
+    "tilemap",
+    "pixel art",
+    "2D game",
+    "game map"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/pixel-art-for-games",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
