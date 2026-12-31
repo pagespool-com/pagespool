@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-website-customization-css-design",
+  "displayName": "Website Customization & CSS Design",
+  "version": "1.0.0",
+  "description": "Change the look of the website you have. Claude tries the CSS on your live page and shows before and after, on a computer and a phone, for you to paste.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/website-screenshots",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "website customization",
+    "custom CSS",
+    "WordPress",
+    "Shopify",
+    "Squarespace"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/website-screenshots",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
