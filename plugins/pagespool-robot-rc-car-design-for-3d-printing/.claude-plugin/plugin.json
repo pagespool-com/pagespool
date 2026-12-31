@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-robot-rc-car-design-for-3d-printing",
+  "displayName": "Robot & RC Car Design for 3D Printing",
+  "version": "1.0.0",
+  "description": "Design robot arms, grippers, walking robots and RC cars to 3D print, with every joint moved to find where parts hit.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/openscad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "robot arm",
+    "gripper",
+    "rc car",
+    "servo",
+    "3d printing"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/openscad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
