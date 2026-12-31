@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-realistic-3d-graphics-design-for-browser-games",
+  "displayName": "Realistic 3D Graphics Design for Browser Games",
+  "version": "1.0.0",
+  "description": "Make a three.js game look real, one step at a time: snow, wet roads, water, evening light. You see before and after for each step.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "three.js",
+    "realistic graphics",
+    "browser game",
+    "shaders",
+    "WebGL"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
