@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-real-city-game-design",
+  "displayName": "Real City Game Design",
+  "version": "1.0.0",
+  "description": "Name a real town and get a 3D game in it: drive, walk or race through its streets on a real map.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/game-builder-for-godot",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "real city game",
+    "game in my city",
+    "real map game",
+    "driving game",
+    "taxi game"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/game-builder-for-godot",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
