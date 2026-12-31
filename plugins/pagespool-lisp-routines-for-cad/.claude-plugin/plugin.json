@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-lisp-routines-for-cad",
+  "displayName": "LISP Routines for CAD",
+  "version": "1.0.0",
+  "description": "Say what your CAD program should do for you and get an AutoLISP routine that has run on a test drawing.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/cad-lisp",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "AutoLISP",
+    "LISP routine",
+    "AutoCAD",
+    "lsp",
+    "CAD automation"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/cad-lisp",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
