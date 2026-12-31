@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-low-poly-3d-model-design-for-games",
   "displayName": "Low Poly 3D Model Design for Games",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe the models your game needs and get them in one style as GLB files: cars, houses, trees, furniture and props.",
   "author": {
     "name": "Pagespool",
