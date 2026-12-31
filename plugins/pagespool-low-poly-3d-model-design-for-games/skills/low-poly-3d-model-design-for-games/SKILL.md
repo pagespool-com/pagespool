@@ -1,6 +1,6 @@
 ---
 name: low-poly-3d-model-design-for-games
-description: "Use when someone wants 3D models, assets, items or props for a game: cars, houses, trees, furniture, one piece or a whole set in one low-poly style, as GLB files for Unity, Unreal, Roblox, Godot or a web page. Open it before asking or modelling anything: what is missing gets chosen. Sets made here are saved: also open it to change or add models. Built with the Godot engine. Not for a level or a scene to walk through, a whole game, a part to print, or a model from a photo."
+description: "Use when someone wants 3D models, assets, items or props for a game: cars, houses, trees, furniture, one piece or a whole set in one low-poly style, as GLB files for Unity, Unreal, Roblox, Godot or a web page. Open it before asking or modelling anything: what is missing gets chosen. Sets made here are saved: also open it to change or add models. Built with the Godot engine. Not for surfaces like a photo, a figure that walks, a level or a scene to walk through, a whole game, a part to print, or a model from a photo."
 ---
 
 # Low Poly 3D Model Design for Games
@@ -13,7 +13,7 @@ description: "Use when someone wants 3D models, assets, items or props for a gam
 - Large form, three to six middle ones (chimney, sill, trim), few small ones (knob). Every piece sinks 0.03 into its neighbor or stands out by 0.02. The back is made too.
 - `bevel` 0.02 to 0.06 near the eye, `vary` 0.3 to 0.6 on leaves, stones, planks, 6 to 12 sides on round things.
 - Vehicles: the body one `prism` with axis "x" and the wheel arches in its outline; the cabin a `hull`, narrower at the top; panes, lights, bumpers on it.
-- What turns or opens is a `part` with its pivot at the axle or hinge; a turret's barrel is a part inside its head. Movements are not in the files: asked for walking or running, say it first; legs, head and arms are parts that a script turns.
+- What turns or opens is a `part` with its pivot at the axle or hinge; a turret's barrel is a part inside its head. Movements are not in these files: a person or an animal that walks comes from `make_animated_character`; one made here has legs, head and arms as parts that a script turns.
 - A prop 200 to 1,500 triangles, a house or car up to 3,000.
 
 Look at each picture. Only a model that floats or looks wrong goes again, with `project`. A second look of the same models is a new set, unless they want the first one replaced.
