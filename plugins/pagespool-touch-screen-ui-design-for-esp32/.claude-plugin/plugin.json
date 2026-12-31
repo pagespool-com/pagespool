@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-touch-screen-ui-design-for-esp32",
+  "displayName": "Touch Screen UI Design for ESP32",
+  "version": "1.0.0",
+  "description": "Describe the screen for your ESP32 project and get the sketch for it. Claude runs it, touches every button and shows you pictures of the display before you wire anything.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/electronics-simulator",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "ESP32",
+    "touch screen",
+    "LVGL",
+    "TFT display",
+    "dashboard"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/electronics-simulator",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
