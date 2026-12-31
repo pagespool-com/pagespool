@@ -21,11 +21,11 @@ All models of a set share one palette. Say "make the roofs blue", and every roof
 
 Sizes are in metres and the zero point is on the ground, so a model stands where you put it. Wheels, doors and rotors are parts of their own and turn round their axle or hinge. The colors are inside the file.
 
-Godot and Unreal Engine take the files when you drag them in, and Roblox Studio through File, Import. Unity first needs its free package glTFast: in the Package Manager choose "Install package by name" and type `com.unity.cloud.gltfast`. We opened finished sets in Godot and in Blender, but not in Unity, Unreal Engine or Roblox Studio.
+Godot and Unreal Engine take the files when you drag them in, and Roblox Studio through File, Import. Unity first needs its free package glTFast: in the Package Manager choose "Install package by name" and type `com.unity.cloud.gltfast`. We opened finished sets in Godot and in Blender and a single model in Unity, but nothing in Unreal Engine or Roblox Studio.
 
 ## What it can't do
 
-The style is low poly: flat faces and plain colors, without painted textures. There are no faces with expressions, no characters with a skeleton and no movements. Simple animals work. It doesn't turn a photo into a model and doesn't copy figures or cars from known games, films or brands.
+The style is low poly: flat faces and plain colors, without painted textures. There are no faces with expressions. Simple animals work, but they stand still: Claude makes a person or an animal that walks with another tool of the same connector. It doesn't turn a photo into a model and doesn't copy figures or cars from known games, films or brands.
 
 Several closed shapes can stand inside each other in one model. That is usual for games, but not made for a 3D printer. Collision shapes are up to your engine.
 
