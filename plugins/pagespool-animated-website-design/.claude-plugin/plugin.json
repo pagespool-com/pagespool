@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-animated-website-design",
+  "displayName": "Animated Website Design",
+  "version": "1.0.0",
+  "description": "A website that moves as visitors scroll. Claude builds it, looks at it on a computer and a phone screen, and mends what jumps or stays blank.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/website-screenshots",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "animated website",
+    "scroll animation",
+    "parallax",
+    "landing page",
+    "GSAP"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/website-screenshots",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
