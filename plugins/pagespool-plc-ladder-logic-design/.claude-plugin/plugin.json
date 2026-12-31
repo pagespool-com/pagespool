@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-plc-ladder-logic-design",
+  "displayName": "PLC & Ladder Logic Design",
+  "version": "1.0.0",
+  "description": "Describe a machine and get its PLC program, tried on a simulated machine, with ladder diagram and timing.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/plc-simulator",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "PLC",
+    "ladder logic",
+    "structured text",
+    "IEC 61131-3",
+    "automation"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/plc-simulator",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
