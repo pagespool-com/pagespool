@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-handheld-game-design",
+  "displayName": "Handheld Game Design",
+  "version": "1.0.0",
+  "description": "Describe a small game for a handheld with a display and buttons. Claude writes the sketch for your ESP32 or Arduino board, plays it with those buttons and shows you how it looks.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/electronics-simulator",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "handheld game",
+    "ESP32",
+    "OLED",
+    "TFT display",
+    "Arduino board"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/electronics-simulator",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
