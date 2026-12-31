@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool 3D Website and Game Maker for three.js": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/threejs"
+    }
+  }
+}
