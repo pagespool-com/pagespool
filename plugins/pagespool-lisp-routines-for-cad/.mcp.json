@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for CAD LISP": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/cadlisp"
+    }
+  }
+}
