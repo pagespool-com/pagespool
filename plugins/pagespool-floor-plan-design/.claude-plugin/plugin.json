@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-floor-plan-design",
   "displayName": "Floor Plan Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe the rooms and get a floor plan to scale, with doors, windows and dimensions, as DWG, DXF and PDF.",
   "author": {
     "name": "Pagespool",
