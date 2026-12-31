@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-sprite-sheet-design-for-2d-games",
+  "displayName": "Sprite Sheet Design for 2D Games",
+  "version": "1.0.0",
+  "description": "Describe a character or animal and get its sprite sheet: idle, walk, run, jump and attack, from the side or in 4 or 8 directions.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/pixel-art-for-games",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "sprite sheet",
+    "pixel art",
+    "2D game",
+    "character animation",
+    "walk cycle"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/pixel-art-for-games",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
