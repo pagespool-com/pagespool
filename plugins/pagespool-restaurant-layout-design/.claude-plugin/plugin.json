@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-restaurant-layout-design",
+  "displayName": "Restaurant Layout Design",
+  "version": "1.0.0",
+  "description": "Lay out a restaurant or café to scale, with seats counted and walkways measured, as a floor plan and in 3D.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/cad",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "restaurant layout",
+    "cafe floor plan",
+    "seating plan",
+    "bar design",
+    "commercial kitchen"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/cad",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
