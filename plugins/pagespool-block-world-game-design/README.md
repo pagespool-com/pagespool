@@ -30,7 +30,7 @@ The Windows program is not signed. Windows warns when it is started for the firs
 
 One idea was tried while this plugin was written, and the game ran in the Godot engine: a desert of striped sandstone with digging, building and caves, a night with creatures that bite and can be killed, and two pickaxes to craft. A program walked 200 blocks, dug into a cave and never fell through the ground. A saved pickaxe was there again after loading.
 
-Closing the game and opening it again in a real browser has not been tried yet, so place a few blocks and try that before you build something big. The game has not been tried on a phone or as a Windows program either.
+The finished web version was opened in Chromium on a computer: a hole was dug and the world saved, the browser was closed, and after opening the file again the hole and the player were where they had been. Your browser keeps the save, so it is gone when you clear the browser's data, and it does not move to another computer with the file. The game has not been tried on a phone or as a Windows program.
 
 ## Account and limits
 
