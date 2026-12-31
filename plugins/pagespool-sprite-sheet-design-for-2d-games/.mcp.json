@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool Pixel Art for Games": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/pixelart"
+    }
+  }
+}
