@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-interactive-3d-website-design",
+  "displayName": "Interactive 3D Website Design",
+  "version": "1.0.0",
+  "description": "A website with a 3D scene that moves while visitors scroll, looked at on a computer and a phone screen before you get it.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "3D website",
+    "scroll animation",
+    "three.js",
+    "landing page",
+    "product page"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
