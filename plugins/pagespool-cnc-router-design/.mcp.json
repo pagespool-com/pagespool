@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool for CNC G-code": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/cnc"
+    }
+  }
+}
