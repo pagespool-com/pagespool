@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pagespool PLC Simulator": {
+      "type": "http",
+      "url": "https://api.pagespool.com/mcp/plc"
+    }
+  }
+}
