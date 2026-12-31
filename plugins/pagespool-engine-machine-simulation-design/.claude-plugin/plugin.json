@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "pagespool-engine-machine-simulation-design",
+  "displayName": "Engine & Machine Simulation Design",
+  "version": "1.0.0",
+  "description": "See how a machine works: an engine, a gearbox, a pump or a clock in 3D that runs, can be cut open and comes apart.",
+  "author": {
+    "name": "Pagespool",
+    "url": "https://pagespool.com"
+  },
+  "homepage": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "license": "MIT",
+  "keywords": [
+    "engine simulation",
+    "exploded view",
+    "cutaway",
+    "3D animation",
+    "mechanism"
+  ],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://pagespool.com/connectors/3d-website-and-game-maker-for-threejs",
+  "supportUrl": "https://pagespool.com/support",
+  "privacyPolicyUrl": "https://pagespool.com/privacy",
+  "termsOfServiceUrl": "https://pagespool.com/terms"
+}
