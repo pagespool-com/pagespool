@@ -5,7 +5,7 @@ description: "Use for every floor plan and for every question how to lay out a h
 
 # Floor Plan Design
 
-Straight to `draw_floor_plan`, never a drawing of your own: rooms, openings and furniture together in the first call, no trial with less. One storey a call. What is missing you assume and name afterwards.
+Straight to `draw_floor_plan`: it checks that rooms and doors fit and gives the plan to scale as DWG, DXF and PDF. Rooms, openings and furniture go together in the first call, no trial with less. One storey a call. What is missing you assume and name afterwards.
 
 **Layout**
 - Sums first: in every row, rooms plus walls give the same width. An outside size or an area limit includes the walls.
