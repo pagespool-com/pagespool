@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-flight-simulator-game-design",
   "displayName": "Flight Simulator Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a flying game and take off: planes, airports, weather and missions, test-flown before you get it.",
   "author": {
     "name": "Pagespool",
