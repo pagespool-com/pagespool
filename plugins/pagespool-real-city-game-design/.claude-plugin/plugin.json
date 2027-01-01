@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-real-city-game-design",
   "displayName": "Real City Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Name a real town and get a 3D game in it: drive, walk or race through its streets on a real map.",
   "author": {
     "name": "Pagespool",
