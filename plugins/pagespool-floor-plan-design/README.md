@@ -34,9 +34,24 @@ The DWG has the format of AutoCAD 2000, which later versions read. The DXF was t
 
 You need a free Pagespool account. Claude asks you to sign in the first time. The free account starts with a few free runs on this connector and then has two a day. A plan takes one run, and so does a changed one. A call that is refused uses none. A plan can have up to 60 rooms, 150 doors and windows and 200 pieces of furniture. What Pro includes is on the [pricing page](https://pagespool.com/pricing).
 
+## What the connector's tools can do
+
+The plugin works through the connector Pagespool CAD Drawing Studio. For a floor plan Claude uses one of its tools, `draw_floor_plan`. Once you are connected, Claude can use the other five as well:
+
+- `draw_floor_plan` draws a floor plan, and `draw_technical_drawing` draws a part or another flat drawing. Neither saves anything in your account.
+- `draw_building` draws a whole building and saves it in your account. A later change replaces the saved building, and the version before it is kept.
+- `get_building_drawings` brings the finished sheets of a building, and `open_saved_building` shows the buildings you saved. Both only read.
+- `delete_saved_building` deletes one saved building and its earlier version for good. It is meant for when you ask for it.
+
+No tool sends messages, publishes anything, makes a payment or changes who has access to something.
+
 ## Data
 
-The plugin sends the rooms, openings, furniture and texts of the plan to api.pagespool.com. They stay in memory for the call and are gone when it ends. The finished files wait in memory for 60 minutes behind download links and are deleted then. Anyone who has a link can download the file during that time. Usage records say which tool was called, when and how the call ended. They don't contain the plan or its texts.
+The plugin sends the rooms, openings, furniture and texts of the plan to api.pagespool.com. A floor plan is not saved in your account: Pagespool holds what was sent only while it draws the plan. The finished files wait in memory for 60 minutes behind download links and are deleted then. Anyone who has a link can download the file during that time.
+
+A whole building is saved. If you ask for one and Claude uses `draw_building`, Pagespool keeps its measures and texts in your account, with one earlier version, so that you can go on later: for 7 days after the last drawing, or, with Pro, for as long as you have the plan and 30 days after it ends. Ask Claude to delete it and it is deleted at once. The finished files of a building are deleted after 24 hours.
+
+Usage records say which tool was called, when and how the call ended. They don't contain a drawing or its texts.
 
 Details are in the [privacy policy](https://pagespool.com/privacy).
 
