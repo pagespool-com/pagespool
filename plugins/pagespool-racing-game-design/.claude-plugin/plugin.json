@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-racing-game-design",
   "displayName": "Racing Game Design",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Describe a racing or driving game and play it, with your own tracks, cars and rivals.",
   "author": {
     "name": "Pagespool",
