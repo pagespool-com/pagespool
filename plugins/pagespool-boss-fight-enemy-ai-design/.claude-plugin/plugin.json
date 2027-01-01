@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-boss-fight-enemy-ai-design",
   "displayName": "Boss Fight & Enemy AI Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a boss or an enemy and fight it: attacks you can read, phases, and guards that search for you.",
   "author": {
     "name": "Pagespool",
