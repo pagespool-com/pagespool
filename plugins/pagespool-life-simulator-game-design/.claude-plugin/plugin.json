@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-life-simulator-game-design",
   "displayName": "Life Simulator Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a life to live and play it year by year: family, work, money and chance, checked over a thousand lives.",
   "author": {
     "name": "Pagespool",
