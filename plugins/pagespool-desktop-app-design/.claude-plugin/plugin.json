@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-desktop-app-design",
   "displayName": "Desktop App Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a small program and get it as a Windows app: trackers, timers, calculators, dashboards and tools.",
   "author": {
     "name": "Pagespool",
