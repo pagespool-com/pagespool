@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-farming-cozy-game-design",
   "displayName": "Farming & Cozy Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a cozy game and play it: a farm, a village or a small shop that grows from day to day.",
   "author": {
     "name": "Pagespool",
