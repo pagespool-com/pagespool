@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-rpg-game-design",
   "displayName": "RPG Game Design",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Describe a role-playing game and play it: turn-based battles, quests, heroes and story choices.",
   "author": {
     "name": "Pagespool",
