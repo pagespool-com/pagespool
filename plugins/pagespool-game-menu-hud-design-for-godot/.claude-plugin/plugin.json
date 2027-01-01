@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-game-menu-hud-design-for-godot",
   "displayName": "Game Menu & HUD Design for Godot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe the menus of your game and try them: title, pause, settings, inventory, health bars, for your own Godot project.",
   "author": {
     "name": "Pagespool",
