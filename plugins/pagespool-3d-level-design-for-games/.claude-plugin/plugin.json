@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-3d-level-design-for-games",
   "displayName": "3D Level Design for Games",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a level or a place for your game and walk through it: streets, caves, castles, stations or race tracks.",
   "author": {
     "name": "Pagespool",
