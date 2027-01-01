@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-game-tester-for-godot",
   "displayName": "Game Tester for Godot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Paste your Godot code and have it played in the engine: you get pictures, the errors and the tested fix.",
   "author": {
     "name": "Pagespool",
