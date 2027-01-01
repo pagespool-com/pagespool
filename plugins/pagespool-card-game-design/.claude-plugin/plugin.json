@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-card-game-design",
   "displayName": "Card Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe a card game with your own rules and play it against the computer, tested over a thousand rounds.",
   "author": {
     "name": "Pagespool",
