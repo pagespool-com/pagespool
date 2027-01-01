@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-realistic-3d-game-design",
   "displayName": "Realistic 3D Game Design",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Make a 3D game look real: light, shadows, materials, weather and film colors, for your own idea or a game you made here.",
   "author": {
     "name": "Pagespool",
