@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-endless-runner-game-design",
   "displayName": "Endless Runner Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe an endless runner and play it: lanes, jumps, coins and characters, and always a way through.",
   "author": {
     "name": "Pagespool",
