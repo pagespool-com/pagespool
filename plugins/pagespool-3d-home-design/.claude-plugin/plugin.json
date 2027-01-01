@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-3d-home-design",
   "displayName": "3D Home Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe your house and walk through it in 3D: rooms, windows, furniture and the light at any hour.",
   "author": {
     "name": "Pagespool",
