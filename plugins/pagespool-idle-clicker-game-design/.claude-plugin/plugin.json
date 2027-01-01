@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-idle-clicker-game-design",
   "displayName": "Idle & Clicker Game Design",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe an idle or clicker game and play it: upgrades, prices and progress, balanced over simulated days.",
   "author": {
     "name": "Pagespool",
