@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-platformer-game-design",
   "displayName": "Platformer Game Design",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Describe a platformer and play it, with levels, enemies, coins and a boss, for browser, Windows or Android.",
   "author": {
     "name": "Pagespool",
