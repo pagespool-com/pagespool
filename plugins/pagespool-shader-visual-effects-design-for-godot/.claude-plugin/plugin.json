@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "pagespool-shader-visual-effects-design-for-godot",
   "displayName": "Shader & Visual Effects Design for Godot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Describe water, fire, glass or magic for your Godot game and see the shader running before you copy it.",
   "author": {
     "name": "Pagespool",
